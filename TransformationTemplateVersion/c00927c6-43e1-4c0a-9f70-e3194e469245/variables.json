@@ -1,0 +1,134 @@
+[
+  {
+    "OriginalCode": "TRANSFORMATION_ID",
+    "Code": "TRANSFORMATION_ID",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "RUN_ID",
+    "Code": "RUN_ID",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "API_ADDRESS",
+    "Code": "API_ADDRESS",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "IP_ADDRESS",
+    "Code": "IP_ADDRESS",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "CONNECTION_STRING",
+    "Code": "CONNECTION_STRING",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "CONNECTION_STRING_HOST",
+    "Code": "CONNECTION_STRING_HOST",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "CONNECTION_STRING_PORT",
+    "Code": "CONNECTION_STRING_PORT",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "CONNECTION_STRING_PASSWORD",
+    "Code": "PGPASSWORD",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "CONNECTION_STRING_DATABASE",
+    "Code": "CONNECTION_STRING_DATABASE",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "DATABASE_SCHEMA",
+    "Code": "DATABASE_SCHEMA",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "ENVIRONMENT_ID",
+    "Code": "ENVIRONMENT_ID",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "CONNECTION_STRING_USER",
+    "Code": "CONNECTION_STRING_USER",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "CONNECTION_STRING_DEV",
+    "Code": "CONNECTION_STRING_DEV",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "CONNECTION_STRING_TEST",
+    "Code": "CONNECTION_STRING_TEST",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "CONNECTION_STRING_PROD",
+    "Code": "CONNECTION_STRING_PROD",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "CONNECTION_STRINGS",
+    "Code": "CONNECTION_STRINGS",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "USER",
+    "Code": "USER",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "WORKFLOW_RUN_ID",
+    "Code": "WORKFLOW_RUN_ID",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "WORKFLOW_ID",
+    "Code": "WORKFLOW_ID",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "WORKFLOW_STEP_ID",
+    "Code": "WORKFLOW_STEP_ID",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "API_TOKEN",
+    "Code": "API_TOKEN",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  },
+  {
+    "OriginalCode": "TEMPORARY_RUN_FOLDER",
+    "Code": "TEMPORARY_RUN_FOLDER",
+    "Value": null,
+    "VariableType": "RunMetadata"
+  }
+]

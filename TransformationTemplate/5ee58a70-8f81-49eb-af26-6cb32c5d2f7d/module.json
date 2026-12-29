@@ -1,0 +1,10 @@
+{
+  "Id": "5ee58a70-8f81-49eb-af26-6cb32c5d2f7d",
+  "Name": "Gravity Spy Similarity Search (secret form)",
+  "Description": "Vyhleda podobne glitche pres verejne REST API Gravity Spy Tools (bez prihlaseni) a volitelne zalozi verejnou Zoo Collection pres panoptes_client. Zooniverse prihlaseni jako secret pole primo ve formulari transformace (ne Global Settings - viz AA-12339).",
+  "DockerRepository": "",
+  "IsSystem": true,
+  "Version": "0.0.1",
+  "StorePackageId": null,
+  "Tags": []
+}

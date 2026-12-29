@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dashboard RequestParameters="false">
+  <Title Text="Postup předvýběru glitchů" />
+  <DataSources>
+    <SqlDataSource Name="pipeline_funnel" ComponentName="sqlDataSource1">
+      <Connection Name="postgreSqlConnection">
+        <Parameters />
+      </Connection>
+      <Query Type="CustomSqlQuery" Name="pipeline_funnel">
+        <Sql>SELECT
+  (SELECT count(*) FROM "gravity-spy-predvyber".raw_gravity_spy_classifications) AS raw_pocet,
+  (SELECT count(*) FROM "gravity-spy-predvyber".stg_glitch_metrics) AS stg_pocet,
+  (SELECT count(*) FROM "gravity-spy-predvyber".mart_glitch_kandidati) AS mart_pocet,
+  (SELECT count(DISTINCT searched_gravityspy_id) FROM "gravity-spy-predvyber".mart_similarity_search_results) AS search_pocet</Sql>
+      </Query>
+      <ConnectionOptions CloseConnection="true" />
+    </SqlDataSource>
+    <SqlDataSource Name="pipeline_funnel_rows" ComponentName="sqlDataSource2">
+      <Connection Name="postgreSqlConnection">
+        <Parameters />
+      </Connection>
+      <Query Type="CustomSqlQuery" Name="pipeline_funnel_rows">
+        <Sql>SELECT '1. Raw data (Zenodo)' AS krok, (SELECT count(*) FROM "gravity-spy-predvyber".raw_gravity_spy_classifications) AS pocet
+UNION ALL
+SELECT '2. Entropie a odstup (stg)', (SELECT count(*) FROM "gravity-spy-predvyber".stg_glitch_metrics)
+UNION ALL
+SELECT '3. Kandidati po filtru (mart)', (SELECT count(*) FROM "gravity-spy-predvyber".mart_glitch_kandidati)
+UNION ALL
+SELECT '4. Similarity Search (hledani)', (SELECT count(DISTINCT searched_gravityspy_id) FROM "gravity-spy-predvyber".mart_similarity_search_results)</Sql>
+      </Query>
+      <ConnectionOptions CloseConnection="true" />
+    </SqlDataSource>
+    <SqlDataSource Name="top_kandidati" ComponentName="sqlDataSource3">
+      <Connection Name="postgreSqlConnection">
+        <Parameters />
+      </Connection>
+      <Query Type="CustomSqlQuery" Name="top_kandidati">
+        <Sql>SELECT gravityspy_id, ml_label, round(entropie_norm::numeric,3) AS entropie_norm, round(snr::numeric,1) AS snr, round(peak_frequency::numeric,1) AS peak_frequency
+FROM "gravity-spy-predvyber".mart_glitch_kandidati
+ORDER BY entropie_norm DESC, snr DESC
+LIMIT 10</Sql>
+      </Query>
+      <ConnectionOptions CloseConnection="true" />
+    </SqlDataSource>
+  </DataSources>
+  <Items>
+    <Chart ComponentName="chartFunnel" Name="Pokles počtu v pipeline" DataSource="sqlDataSource2" DataMember="pipeline_funnel_rows">
+      <DataItems>
+        <Dimension DataMember="krok" DefaultId="DataItem4" />
+        <Measure DataMember="pocet" DefaultId="DataItem5" />
+      </DataItems>
+      <Arguments>
+        <Argument DefaultId="DataItem4" />
+      </Arguments>
+      <Panes>
+        <Pane Name="Pane 1">
+          <Series>
+            <Simple Name="Počet">
+              <Value DefaultId="DataItem5" />
+            </Simple>
+          </Series>
+        </Pane>
+      </Panes>
+    </Chart>
+    <Grid ComponentName="gridTopKandidati" Name="Top 10 kandidátů (entropie, SNR)" DataSource="sqlDataSource3" DataMember="top_kandidati">
+      <DataItems>
+        <Dimension DataMember="gravityspy_id" DefaultId="DataItem7" />
+        <Dimension DataMember="ml_label" DefaultId="DataItem8" />
+        <Measure DataMember="entropie_norm" SummaryType="Max" DefaultId="DataItem9" />
+        <Measure DataMember="snr" SummaryType="Max" DefaultId="DataItem10" />
+        <Measure DataMember="peak_frequency" SummaryType="Max" DefaultId="DataItem11" />
+      </DataItems>
+      <GridColumns>
+        <GridDimensionColumn>
+          <Dimension DefaultId="DataItem7" />
+        </GridDimensionColumn>
+        <GridDimensionColumn>
+          <Dimension DefaultId="DataItem8" />
+        </GridDimensionColumn>
+        <GridMeasureColumn>
+          <Measure DefaultId="DataItem9" />
+        </GridMeasureColumn>
+        <GridMeasureColumn>
+          <Measure DefaultId="DataItem10" />
+        </GridMeasureColumn>
+        <GridMeasureColumn>
+          <Measure DefaultId="DataItem11" />
+        </GridMeasureColumn>
+      </GridColumns>
+      <GridOptions />
+      <ColumnFilterOptions />
+    </Grid>
+    <Card ComponentName="cardDashboardItem1" Name="Postup zpracování" DataSource="sqlDataSource1" DataMember="pipeline_funnel">
+      <DataItems>
+        <Measure DataMember="raw_pocet" SummaryType="Max" DefaultId="DataItem0" />
+        <Measure DataMember="stg_pocet" SummaryType="Max" DefaultId="DataItem1" />
+        <Measure DataMember="mart_pocet" SummaryType="Max" DefaultId="DataItem2" />
+        <Measure DataMember="search_pocet" SummaryType="Max" DefaultId="DataItem3" />
+      </DataItems>
+      <Card Name="1. Raw data (Zenodo)">
+        <ActualValue DefaultId="DataItem0" />
+        <CardDeltaOptions ResultIndicationMode="NoIndication" />
+        <AbsoluteVariationNumericFormat />
+        <PercentVariationNumericFormat />
+        <PercentOfTargetNumericFormat />
+        <LayoutTemplate MinWidth="140" Type="Lightweight">
+          <MainValue Visible="true" ValueType="ActualValue" DimensionIndex="0" />
+          <SubValue Visible="true" ValueType="Title" DimensionIndex="0" />
+          <BottomValue Visible="true" ValueType="Subtitle" DimensionIndex="0" />
+          <DeltaIndicator Visible="false" />
+          <Sparkline Visible="false" />
+        </LayoutTemplate>
+      </Card>
+      <Card Name="2. Entropie a odstup (stg)">
+        <ActualValue DefaultId="DataItem1" />
+        <CardDeltaOptions ResultIndicationMode="NoIndication" />
+        <AbsoluteVariationNumericFormat />
+        <PercentVariationNumericFormat />
+        <PercentOfTargetNumericFormat />
+        <LayoutTemplate MinWidth="140" Type="Lightweight">
+          <MainValue Visible="true" ValueType="ActualValue" DimensionIndex="0" />
+          <SubValue Visible="true" ValueType="Title" DimensionIndex="0" />
+          <BottomValue Visible="true" ValueType="Subtitle" DimensionIndex="0" />
+          <DeltaIndicator Visible="false" />
+          <Sparkline Visible="false" />
+        </LayoutTemplate>
+      </Card>
+      <Card Name="3. Kandidáti po filtru (mart)">
+        <ActualValue DefaultId="DataItem2" />
+        <CardDeltaOptions ResultIndicationMode="NoIndication" />
+        <AbsoluteVariationNumericFormat />
+        <PercentVariationNumericFormat />
+        <PercentOfTargetNumericFormat />
+        <LayoutTemplate MinWidth="140" Type="Lightweight">
+          <MainValue Visible="true" ValueType="ActualValue" DimensionIndex="0" />
+          <SubValue Visible="true" ValueType="Title" DimensionIndex="0" />
+          <BottomValue Visible="true" ValueType="Subtitle" DimensionIndex="0" />
+          <DeltaIndicator Visible="false" />
+          <Sparkline Visible="false" />
+        </LayoutTemplate>
+      </Card>
+      <Card Name="4. Similarity Search (hledání)">
+        <ActualValue DefaultId="DataItem3" />
+        <CardDeltaOptions ResultIndicationMode="NoIndication" />
+        <AbsoluteVariationNumericFormat />
+        <PercentVariationNumericFormat />
+        <PercentOfTargetNumericFormat />
+        <LayoutTemplate MinWidth="140" Type="Lightweight">
+          <MainValue Visible="true" ValueType="ActualValue" DimensionIndex="0" />
+          <SubValue Visible="true" ValueType="Title" DimensionIndex="0" />
+          <BottomValue Visible="true" ValueType="Subtitle" DimensionIndex="0" />
+          <DeltaIndicator Visible="false" />
+          <Sparkline Visible="false" />
+        </LayoutTemplate>
+      </Card>
+    </Card>
+    <TextBox ComponentName="docTextBox" Name="Popis a vysvětlivky">
+      <Text>{\rtf1\ansi\ansicpg1250\uc1\deff0{\fonttbl{\f1\fswiss\fcharset238 Segoe UI;}}\pard\plain\sb120\sa60\ql\f1\fs22\b O dashboardu\b0\par\pard\plain\sa80\ql\f1\fs19 Dashboard dokumentuje postup workflow wfl_predvyber_glitchu v projektu gravity-spy-predvyber: jak se z 15 305 surov\u253\'fdch strojov\u253\'fdch klasifikac\u237\'ed Gravity Spy (Zenodo, DOI 10.5281/zenodo.5649212, CC BY 4.0, b\u283\'ech O1) postupn\u283\'ec vybere mal\u225\'e1 skupina skute\u269\'e8n\u283\'ec zaj\u237\'edmav\u253\'fdch kandid\u225\'e1t\u367\'f9 a jak se nad jedn\u237\'edm z nich spust\u237\'ed Similarity Search a zalo\u382\'9e\u237\'ed ve\u345\'f8ejn\u225\'e1 kolekce na Zooniverse.\par\pard\plain\sa80\ql\f1\fs19 Smysl: Gravity Spy v hlavn\u237\'edm klasifika\u269\'e8n\u237\'edm rozhran\u237\'ed p\u345\'f8edkl\u225\'e1d\u225\'e1 poruchy podle fronty, ne podle zaj\u237\'edmavosti. Drtiv\u225\'e1 v\u283\'ect\u353\'9aina p\u345\'f8\u237\'edpad\u367\'f9 je nudn\u225\'e1 a model si je jist\u253\'fd. Tenhle postup to obrac\u237\'ed - vlastn\u237\'edm filtrem (entropie + SNR) se vybere jen p\u225\'e1r des\u237\'edtek p\u345\'f8\u237\'edpad\u367\'f9, kde si model naopak nen\u237\'ed jist\u253\'fd, a teprve u nich se jde do prost\u345\'f8ed\u237\'ed projektu hledat podobnost.\par\pard\plain\sa80\ql\f1\fs19 Co z \u269\'e8\u237\'edsel nen\u237\'ed vid\u283\'ect: data pokr\u253\'fdvaj\u237\'ed jen b\u283\'ech O1 (uzav\u345\'f8en\u253\'fd, strojov\u233\'e9 klasifikace z roku 2021) - ne aktu\u225\'e1ln\u237\'ed O4 data, na kter\u253\'fdch dnes prob\u237\'edh\u225\'e1 \u382\'9eiv\u225\'e1 klasifikace na Zooniverse. Filtr je proto metoda a ov\u283\'ec\u345\'f8en\u237\'ed p\u345\'f8\u237\'edstupu, ne p\u345\'f8\u237\'edm\u253\'fd p\u345\'f8\u237\'edsp\u283\'ecvek k dne\u353\'9an\u237\'ed pr\u225\'e1ci projektu. Karta "Similarity Search" ukazuje po\u269\'e8et R\u366\'d9ZN\u221\'ddCH hledan\u253\'fdch gravityspy_id (zat\u237\'edm 1 testovac\u237\'ed kandid\u225\'e1t), ne po\u269\'e8et nalezen\u253\'fdch podobn\u253\'fdch p\u345\'f8\u237\'edpad\u367\'f9 - t\u283\'ecch se p\u345\'f8i jednom hled\u225\'e1n\u237\'ed vrac\u237\'ed des\u237\'edtky.\par\pard\plain\sb120\sa60\ql\f1\fs22\b Vysv\u283\'ectlivky a metriky\b0\par\pard\plain\sa40\ql\fi-180\li180\f1\fs19 舦\'95\tab {\b 1. Raw data (Zenodo)} 舑\'96 Po\u269\'e8et \u345\'f8\u225\'e1dk\u367\'f9 sta\u382\'9een\u253\'fdch ze Zenoda (CSV H1_O1, CC BY 4.0) a zapsan\u253\'fdch 1:1 do raw tabulky. Krok workflow: raw_gravity_spy_import (Python transformace, stahuje p\u345\'f8\u237\'edmo z Zenodo API).; count(*) z raw_gravity_spy_classifications\par\pard\plain\sa40\ql\fi-180\li180\f1\fs19 舦\'95\tab {\b 2. Entropie a odstup (stg)} 舑\'96 Kolik \u345\'f8\u225\'e1dk\u367\'f9 m\u225\'e1 spo\u269\'e8\u237\'edtanou normalizovanou Shannonovu entropii pravd\u283\'ecpodobnostn\u237\'edho vektoru 22 t\u345\'f8\u237\'edd a odstup mezi prvn\u237\'ed a druhou nejpravd\u283\'ecpodobn\u283\'ecj\u353\'9a\u237\'ed t\u345\'f8\u237\'eddou. Vysok\u225\'e1 entropie / mal\u253\'fd odstup = model si NEN\u205\'cd jist\u253\'fd. Krok workflow: stg_glitch_metrics.; count(*) z stg_glitch_metrics\par\pard\plain\sa40\ql\fi-180\li180\f1\fs19 舦\'95\tab {\b 3. Kandid\u225\'e1ti po filtru (mart)} 舑\'96 Kolik p\u345\'f8\u237\'edpad\u367\'f9 pro\u353\'9alo filtrem SNR &gt; 10 (nen\u237\'ed to jen \u353\'9aum) A entropie_norm &gt; 0.4 (model si nen\u237\'ed jist\u253\'fd). Toto jsou kandid\u225\'e1ti pro ru\u269\'e8n\u237\'ed/vizu\u225\'e1ln\u237\'ed kontrolu. Krok workflow: mart_glitch_kandidati.; count(*) z mart_glitch_kandidati WHERE snr &gt; 10 AND entropie_norm &gt; 0.4\par\pard\plain\sa40\ql\fi-180\li180\f1\fs19 舦\'95\tab {\b 4. Similarity Search (hled\u225\'e1n\u237\'ed)} 舑\'96 Kolik r\u367\'f9zn\u253\'fdch kandid\u225\'e1t\u367\'f9 (gravityspy_id) bylo dosud zad\u225\'e1no do Similarity Search na Gravity Spy Tools - ve\u345\'f8ejn\u233\'e9 REST API najde p\u345\'f8\u237\'edpady podobn\u233\'e9 podle vlastn\u237\'ed 200rozm\u283\'ecrn\u233\'e9 reprezentace modelu (ne podle metadat) a zalo\u382\'9e\u237\'ed z nich ve\u345\'f8ejnou kolekci na Zooniverse. Krok workflow: similarity_search_candidate.; count(DISTINCT searched_gravityspy_id) z mart_similarity_search_results\par\pard\plain\sa40\ql\fi-180\li180\f1\fs19 舦\'95\tab {\b Po\u345\'f8ad\u237\'ed krok\u367\'f9 workflow} 舑\'96 wfl_predvyber_glitchu spou\u353\'9at\u237\'ed transformace v tomto po\u345\'f8ad\u237\'ed: raw_gravity_spy_import -&gt; stg_glitch_metrics -&gt; mart_glitch_kandidati -&gt; similarity_search_candidate. Zooniverse p\u345\'f8ihl\u225\'e1\u353\'9aen\u237\'ed je secret pole p\u345\'f8\u237\'edmo na transformaci similarity_search_candidate (ne Global Settings - viz Jira AA-12339).\par\pard\plain\sa40\ql\fi-180\li180\f1\fs19 舦\'95\tab {\b Zalo\u382\'9een\u233\'e9 kolekce (uk\u225\'e1zka)} 舑\'96 Pro kandid\u225\'e1ta mN8O8ofiwO (nejvy\u353\'9a\u353\'9a\u237\'ed entropie ze v\u353\'9aech 122, SNR 1126): https://www.zooniverse.org/projects/zooniverse/gravity-spy/collections/robozor/collection-similar-to-3835493-id-e9yeh\par\pard\plain\sb120\sa60\ql\f1\fs22\b Zdroje\b0\par\pard\plain\sa80\ql\f1\fs19 Data: raw_gravity_spy_classifications, stg_glitch_metrics, mart_glitch_kandidati, mart_similarity_search_results.; Tabulky a pohledy sch\u233\'e9matu 舢\'84gravity-spy-predvyber舠\'93 ze SQL dotaz\u367\'f9 objektu.\par}</Text>
+    </TextBox>
+  </Items>
+  <LayoutTree>
+    <LayoutGroup Orientation="Vertical">
+      <LayoutGroup>
+        <LayoutItem DashboardItem="cardDashboardItem1" />
+      </LayoutGroup>
+      <LayoutItem DashboardItem="chartFunnel" />
+      <LayoutItem DashboardItem="gridTopKandidati" />
+      <LayoutItem DashboardItem="docTextBox" />
+    </LayoutGroup>
+  </LayoutTree>
+</Dashboard>

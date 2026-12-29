@@ -1,0 +1,10 @@
+{
+  "Id": "68449d69-f1ce-47d4-8238-1bcbc59ec8b5",
+  "TransformationTemplateId": "3e5d4a43-c131-4292-a1b1-285566ec3e0f",
+  "TransformationTemplateVersionId": "c00927c6-43e1-4c0a-9f70-e3194e469245",
+  "ScriptFile": "script.sql",
+  "ParametersFile": "parameters.json",
+  "Name": "stg_glitch_metrics",
+  "Description": "Spocita z pravdepodobnostniho vektoru 22 trid glitchu Gravity Spy normalizovanou entropii (Shannon/ln(22)) a odstup top1-top2. Zdroj: raw_gravity_spy_classifications (import ze Zenodo DOI 10.5281/zenodo.5649212, napr. H1_O1.csv).",
+  "Version": "1.0.2"
+}

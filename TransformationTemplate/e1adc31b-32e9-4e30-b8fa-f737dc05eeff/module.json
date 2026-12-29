@@ -1,0 +1,10 @@
+{
+  "Id": "e1adc31b-32e9-4e30-b8fa-f737dc05eeff",
+  "Name": "Gravity Spy Similarity Search",
+  "Description": "Vyhleda podobne glitche pres verejne REST API Gravity Spy Tools (bez prihlaseni) a volitelne zalozi verejnou Zoo Collection pres panoptes_client (vyzaduje Zooniverse ucet).",
+  "DockerRepository": "",
+  "IsSystem": true,
+  "Version": "0.0.2",
+  "StorePackageId": null,
+  "Tags": []
+}

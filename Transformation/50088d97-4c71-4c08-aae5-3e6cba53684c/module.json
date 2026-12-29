@@ -1,0 +1,10 @@
+{
+  "Id": "50088d97-4c71-4c08-aae5-3e6cba53684c",
+  "TransformationTemplateId": "3e5d4a43-c131-4292-a1b1-285566ec3e0f",
+  "TransformationTemplateVersionId": "c00927c6-43e1-4c0a-9f70-e3194e469245",
+  "ScriptFile": "script.sql",
+  "ParametersFile": "parameters.json",
+  "Name": "kb-check-glitch-site-distribution",
+  "Description": "Ov\u011B\u0159en\u00ED tvrzen\u00ED korpusu glanzer23-site-distribution-differs: rozd\u011Blen\u00ED t\u0159\u00EDd glitch\u016F H1 vs L1 (ch\u00ED-kvadr\u00E1t test homogenity). V\u00FDstupy kb_check_glitch_site_distribution a kb_check_glitch_site_chi2.",
+  "Version": "1.0.0"
+}

@@ -1,0 +1,209 @@
+{
+  "translations": {
+    "en": {
+      "Vyhledávání": "Vyhledávání",
+      "GravitySpy ID": "GravitySpy ID",
+      "Kolik podobných vrátit": "Kolik podobných vrátit",
+      "Detektor": "Detektor",
+      "Pozorovací běh": "Pozorovací běh",
+      "Kolekce": "Kolekce",
+      "Založit i veřejnou Zoo kolekci?": "Založit i veřejnou Zoo kolekci?",
+      "Zooniverse uživatelské jméno": "Zooniverse uživatelské jméno",
+      "Zooniverse heslo": "Zooniverse heslo"
+    }
+  },
+  "secrets": [
+    {
+      "dataField": "ZOONIVERSE_PASSWORD",
+      "label": "Zooniverse heslo",
+      "description": "Vyplnte primo ve FE na konkretni transformaci - nikdy neopusti secret uloziste."
+    }
+  ],
+  "structure": [
+    {
+      "label": "Vyhledávání",
+      "visible": true,
+      "form": {
+        "colCount": 2,
+        "items": [
+          {
+            "itemType": "input",
+            "label": "GravitySpy ID",
+            "dataField": "GRAVITYSPY_ID",
+            "type": "text",
+            "description": "10znakové ID poruchy (gravityspy_id) ze stažené tabulky nebo Zooniverse metadat.",
+            "validation": [
+              {
+                "type": "required"
+              }
+            ]
+          },
+          {
+            "itemType": "input",
+            "label": "Kolik podobných vrátit",
+            "dataField": "HOWMANY",
+            "type": "number",
+            "description": "1-200 (limit Gravity Spy Tools).",
+            "defaultValue": 20,
+            "validation": [
+              {
+                "type": "required"
+              }
+            ]
+          },
+          {
+            "itemType": "input",
+            "label": "Detektor",
+            "dataField": "IFO",
+            "type": "select",
+            "defaultValue": "H1",
+            "options": [
+              {
+                "value": "H1",
+                "label": "H1"
+              },
+              {
+                "value": "L1",
+                "label": "L1"
+              },
+              {
+                "value": "H1+L1",
+                "label": "H1+L1"
+              },
+              {
+                "value": "H1+L1+V1",
+                "label": "H1+L1+V1"
+              },
+              {
+                "value": "L1+V1",
+                "label": "L1+V1"
+              },
+              {
+                "value": "V1",
+                "label": "V1"
+              }
+            ],
+            "validation": [
+              {
+                "type": "required"
+              }
+            ]
+          },
+          {
+            "itemType": "input",
+            "label": "Pozorovací běh",
+            "dataField": "ERA",
+            "type": "select",
+            "defaultValue": "ALL",
+            "options": [
+              {
+                "value": "ALL",
+                "label": "ALL"
+              },
+              {
+                "value": "O1",
+                "label": "O1"
+              },
+              {
+                "value": "ER10",
+                "label": "ER10"
+              },
+              {
+                "value": "O2a",
+                "label": "O2a"
+              },
+              {
+                "value": "ER13",
+                "label": "ER13"
+              },
+              {
+                "value": "ER14",
+                "label": "ER14"
+              },
+              {
+                "value": "O3a",
+                "label": "O3a"
+              },
+              {
+                "value": "O3b",
+                "label": "O3b"
+              },
+              {
+                "value": "O3",
+                "label": "O3"
+              },
+              {
+                "value": "ER15",
+                "label": "ER15"
+              },
+              {
+                "value": "O4",
+                "label": "O4"
+              }
+            ],
+            "validation": [
+              {
+                "type": "required"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Kolekce",
+      "visible": true,
+      "form": {
+        "colCount": 2,
+        "items": [
+          {
+            "itemType": "input",
+            "label": "Založit i veřejnou Zoo kolekci?",
+            "dataField": "CREATE_COLLECTION",
+            "type": "select",
+            "defaultValue": "NE",
+            "options": [
+              {
+                "value": "NE",
+                "label": "NE"
+              },
+              {
+                "value": "ANO",
+                "label": "ANO"
+              }
+            ],
+            "validation": [
+              {
+                "type": "required"
+              }
+            ]
+          },
+          {
+            "itemType": "input",
+            "label": "Zooniverse uživatelské jméno",
+            "dataField": "ZOONIVERSE_USERNAME",
+            "type": "text",
+            "visible": [
+              "CREATE_COLLECTION",
+              "=",
+              "ANO"
+            ]
+          },
+          {
+            "itemType": "input",
+            "label": "Zooniverse heslo",
+            "dataField": "ZOONIVERSE_PASSWORD",
+            "type": "text",
+            "description": "Vyplnte primo ve FE na konkretni transformaci - nikdy neopusti secret uloziste.",
+            "isPassword": true,
+            "visible": [
+              "CREATE_COLLECTION",
+              "=",
+              "ANO"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "translations": {
+    "en": {
+      "Indexace": "Indexace",
+      "Co indexovat": "Co indexovat",
+      "Soubor ve Files": "Soubor ve Files",
+      "Složka ve Files": "Složka ve Files",
+      "Požadavek (MCP)": "Požadavek (MCP)",
+      "Nejvýš nových vektorů na běh": "Nejvýš nových vektorů na běh",
+      "Služba embeddingů": "Služba embeddingů",
+      "Tokenizér": "Tokenizér",
+      "Adresa služby": "Adresa služby",
+      "API klíč": "API klíč",
+      "Model: Qwen/Qwen3-Embedding-0.6B · revize 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3 · 1024 rozměrů": "Model: Qwen/Qwen3-Embedding-0.6B · revize 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3 · 1024 rozměrů"
+    }
+  },
+  "secrets": [
+    {
+      "dataField": "KB_EMBEDDINGS_API_KEY",
+      "label": "API klíč",
+      "description": "Jen pro externí službu embeddingů. Klíč, se kterým běží externí služba TEI (při spuštění kontejneru parametr --api-key nebo proměnná API_KEY) — získáš ho od správce té služby / stroje. Služba instance (standard) klíč nemá, tady se nic nevyplňuje. Uloží se do tajného úložiště Datarity."
+    }
+  ],
+  "structure": [
+    {
+      "label": "Indexace",
+      "visible": true,
+      "form": {
+        "colCount": 2,
+        "items": [
+          {
+            "itemType": "input",
+            "label": "Co indexovat",
+            "dataField": "KB_MODE",
+            "type": "select",
+            "description": "Celý projekt = všechny úseky s textem a tvrzení znalostní vrstvy projektu (zmizelé položky se z indexu odeberou). Soubor / složka ve Files = jen zdroje s originálem ve výběru a tvrzení z jejich úseků; zdroje převzaté z webu (adresa url:, např. arXiv) se tu nezahrnují a položky mimo výběr v indexu zůstávají.",
+            "defaultValue": "project",
+            "options": [
+              {
+                "value": "project",
+                "label": "Celý projekt"
+              },
+              {
+                "value": "file",
+                "label": "Soubor ve Files"
+              },
+              {
+                "value": "folder",
+                "label": "Složka ve Files"
+              }
+            ],
+            "validation": [
+              {
+                "type": "required"
+              }
+            ]
+          },
+          {
+            "itemType": "input",
+            "label": "Soubor ve Files",
+            "dataField": "KB_PATH",
+            "type": "filePath",
+            "description": "Vyber soubor — indexuje se zdroj (zdroje), jehož originálem je tento soubor. Je-li seznam prázdný, vyber projekt v záhlaví.",
+            "validation": [
+              {
+                "type": "required"
+              }
+            ],
+            "visible": [
+              "KB_MODE",
+              "=",
+              "file"
+            ]
+          },
+          {
+            "itemType": "input",
+            "label": "Složka ve Files",
+            "dataField": "KB_FOLDER",
+            "type": "text",
+            "description": "Cesta složky ve Files projektu zadaná ručně, např. smernice nebo smernice/2026, bez úvodního lomítka; zahrnou se i podsložky.",
+            "validation": [
+              {
+                "type": "required"
+              }
+            ],
+            "visible": [
+              "KB_MODE",
+              "=",
+              "folder"
+            ]
+          },
+          {
+            "itemType": "input",
+            "label": "Požadavek (MCP)",
+            "dataField": "KB_REQUEST",
+            "type": "text",
+            "description": "Vyplňuje asistent (MCP) — odkaz na požadavek ve Files. Ručně nech prázdné.",
+            "visible": [
+              "KB_MODE",
+              "=",
+              "mcp"
+            ]
+          },
+          {
+            "itemType": "input",
+            "label": "Nejvýš nových vektorů na běh",
+            "dataField": "KB_MAX_NEW_VECTORS",
+            "type": "number",
+            "description": "Služba na CPU počítá ~12 s na kousek textu; 250 ≈ 50 min. Zbytek dopočítá další spuštění (navazuje).",
+            "defaultValue": 250
+          }
+        ]
+      }
+    },
+    {
+      "label": "Služba embeddingů",
+      "visible": true,
+      "form": {
+        "colCount": 2,
+        "items": [
+          {
+            "itemType": "group",
+            "label": "Model: Qwen/Qwen3-Embedding-0.6B · revize 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3 · 1024 rozměrů",
+            "visible": true,
+            "colCount": 2,
+            "items": [
+              {
+                "itemType": "input",
+                "label": "Tokenizér",
+                "dataField": "KB_EMBEDDINGS",
+                "type": "select",
+                "description": "Model: Qwen/Qwen3-Embedding-0.6B · revize 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3 · 1024 rozměrů. Standard = služba instance http://datarity-embeddings bez klíče. Externí služba musí běžet na image Hugging Face Text Embeddings Inference (TEI, např. ghcr.io/huggingface/text-embeddings-inference:cpu-1.10 nebo GPU varianta 1.10) s modelem Qwen/Qwen3-Embedding-0.6B v revizi 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3 (--model-id … --revision …). Před indexací se to ověří (/info), jinak běh skončí chybou a nic nezapíše.",
+                "defaultValue": "standard",
+                "options": [
+                  {
+                    "value": "standard",
+                    "label": "Služba instance (standard)"
+                  },
+                  {
+                    "value": "external",
+                    "label": "Externí služba (stejný model)"
+                  }
+                ],
+                "validation": [
+                  {
+                    "type": "required"
+                  }
+                ]
+              },
+              {
+                "itemType": "input",
+                "label": "Adresa služby",
+                "dataField": "KB_EMBEDDINGS_URL",
+                "type": "text",
+                "description": "Kořen služby TEI (bez /embed), např. http://192.168.1.20:8080. Externí služba musí běžet na image Hugging Face Text Embeddings Inference (TEI, např. ghcr.io/huggingface/text-embeddings-inference:cpu-1.10 nebo GPU varianta 1.10) s modelem Qwen/Qwen3-Embedding-0.6B v revizi 97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3 (--model-id … --revision …).",
+                "validation": [
+                  {
+                    "type": "required"
+                  }
+                ],
+                "visible": [
+                  "KB_EMBEDDINGS",
+                  "=",
+                  "external"
+                ]
+              },
+              {
+                "itemType": "input",
+                "label": "API klíč",
+                "dataField": "KB_EMBEDDINGS_API_KEY",
+                "type": "text",
+                "description": "Jen pro externí službu embeddingů. Klíč, se kterým běží externí služba TEI (při spuštění kontejneru parametr --api-key nebo proměnná API_KEY) — získáš ho od správce té služby / stroje. Služba instance (standard) klíč nemá, tady se nic nevyplňuje. Uloží se do tajného úložiště Datarity.",
+                "validation": [
+                  {
+                    "type": "required"
+                  }
+                ],
+                "isPassword": true,
+                "visible": [
+                  "KB_EMBEDDINGS",
+                  "=",
+                  "external"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

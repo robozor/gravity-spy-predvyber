@@ -1,0 +1,10 @@
+{
+  "Id": "3e5d4a43-c131-4292-a1b1-285566ec3e0f",
+  "Name": "SQL Script - PostgreSQL",
+  "Description": "For custom SQL scripting - PostgreSQL",
+  "DockerRepository": "",
+  "IsSystem": true,
+  "Version": "8.0.0",
+  "StorePackageId": "019bb19d-fe91-76ae-904e-cd8b0ba875c0",
+  "Tags": []
+}

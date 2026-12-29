@@ -1,0 +1,10 @@
+{
+  "Id": "d79ed2ac-9923-4e24-94f5-fe43db55b5ed",
+  "TransformationTemplateId": "74d8dddb-ac52-4f2c-ab1a-ee25dc05732b",
+  "TransformationTemplateVersionId": "38f25ace-da41-4306-8eaf-a46abe1f9e06",
+  "ScriptFile": "script.py",
+  "ParametersFile": null,
+  "Name": "kb-research-mechanismus-sumu",
+  "Description": "Znalostn\u00ED vrstva: s\u00E9mantick\u00E1 re\u0161er\u0161e \u0060mechanismus-sumu\u0060 (BGE-M3). Spravuje datarity_knowledge_research \u2014 needitovat ru\u010Dn\u011B.",
+  "Version": "1.0.0"
+}

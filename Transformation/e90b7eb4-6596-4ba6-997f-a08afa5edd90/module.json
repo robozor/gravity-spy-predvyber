@@ -1,0 +1,10 @@
+{
+  "Id": "e90b7eb4-6596-4ba6-997f-a08afa5edd90",
+  "TransformationTemplateId": "74d8dddb-ac52-4f2c-ab1a-ee25dc05732b",
+  "TransformationTemplateVersionId": "38f25ace-da41-4306-8eaf-a46abe1f9e06",
+  "ScriptFile": "script.py",
+  "ParametersFile": null,
+  "Name": "kb-import-gravity-spy-l1-o1",
+  "Description": "Test M3 (datov\u00E1 pot\u0159eba): st\u00E1hne L1_O1.csv ze Zenoda (DOI 10.5281/zenodo.5649212, CC BY 4.0) a zap\u00ED\u0161e 1:1 jako raw_gravity_spy_classifications_l1_o1 (dopln\u011Bk k H1_O1).",
+  "Version": "1.0.4"
+}

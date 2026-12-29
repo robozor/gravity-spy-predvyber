@@ -1,0 +1,172 @@
+{
+    "translations": {
+        "en": {
+            "Connection": "Connection"
+        }
+    },
+    "structure": [
+        {
+            "label": "Connection",
+            "visible": true,
+            "form": {
+                "colCount": 1,
+                "items": [
+                    {
+                        "itemType": "group",
+                        "visible": true,
+                        "label": "PostgreSQL connection string setting",
+                        "colCount": 2,
+                        "items": [
+                            {
+                                "itemType": "input",
+                                "visible": true,
+                                "label": "Origin of source",
+                                "dataField": "SOURCE",
+                                "defaultValue": "APP",
+                                "type": "select",
+                                "options": [
+                                    {
+                                        "value": "APP",
+                                        "label": "Source is in application"
+                                    },
+                                    {
+                                        "value": "FOREIGN",
+                                        "label": "Source is on different server"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "visible": [
+                                    [
+                                        "SOURCE",
+                                        "=",
+                                        "APP"
+                                    ]
+                                ],
+                                "label": "Environment to take data from",
+                                "dataField": "SOURCE_ENVIRONMENT",
+                                "defaultValue": "ACTIVE",
+                                "type": "select",
+                                "options": [
+                                    {
+                                        "value": "ACTIVE",
+                                        "label": "Current session environment"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Host",
+                                "dataField": "CONNECTION_STRING_HOST",
+                                "type": "text",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "SOURCE",
+                                        "=",
+                                        "FOREIGN"
+                                    ]
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Port",
+                                "dataField": "CONNECTION_STRING_PORT",
+                                "type": "text",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "SOURCE",
+                                        "=",
+                                        "FOREIGN"
+                                    ]
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "User login",
+                                "dataField": "CONNECTION_STRING_USER",
+                                "type": "text",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "SOURCE",
+                                        "=",
+                                        "FOREIGN"
+                                    ]
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Password",
+                                "isPassword": true,
+                                "dataField": "PGPASSWORD",
+                                "type": "text",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "SOURCE",
+                                        "=",
+                                        "FOREIGN"
+                                    ]
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Database name",
+                                "dataField": "CONNECTION_STRING_DATABASE",
+                                "type": "text",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "SOURCE",
+                                        "=",
+                                        "FOREIGN"
+                                    ]
+                                ],
+                                "colSpan": 1
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

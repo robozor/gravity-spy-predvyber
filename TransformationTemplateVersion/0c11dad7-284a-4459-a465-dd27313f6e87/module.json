@@ -1,0 +1,37 @@
+{
+  "Version": "1.0.6",
+  "IsDevVersion": false,
+  "Description": "error regex\n",
+  "Id": "0c11dad7-284a-4459-a465-dd27313f6e87",
+  "ParentId": "74d8dddb-ac52-4f2c-ab1a-ee25dc05732b",
+  "ScriptType": "Python",
+  "ScriptFile": "script.py",
+  "DockerScriptPath": "/",
+  "DockerScriptName": "script.py",
+  "ReplaceParametersInScript": false,
+  "ReplaceVariablesInScript": true,
+  "ParameterStructureFile": "parameters.json",
+  "VariablesFile": "variables.json",
+  "ParameterUsageType": "Environment",
+  "DockerParameterFilePath": null,
+  "DockerParameterFileName": null,
+  "Dockerfile": "Dockerfile",
+  "IsScriptVisible": true,
+  "DockerImage": "ambicasro/aas-python:3.12.11",
+  "DockerWorkDir": "/",
+  "DockerRunCommand": [
+    "python",
+    "/script.py"
+  ],
+  "DockerRunVolumePath": "/run-data",
+  "ErrorFilter": [
+    "(^|[\\s\u0022:])error([\\s\u0022:]|$)",
+    "execution halted",
+    "your event was recorded in sentry",
+    "traceback \\(most recent call last\\)",
+    "^\\s*\\w*Error"
+  ],
+  "WarningFilter": [
+    "(^|[\\s\u0022:])warning([\\s\u0022:]|$)"
+  ]
+}

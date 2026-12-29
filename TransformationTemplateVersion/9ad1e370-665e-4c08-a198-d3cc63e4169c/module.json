@@ -1,0 +1,37 @@
+{
+  "Version": "1.0.0",
+  "IsDevVersion": false,
+  "Description": "Vyhleda podobne glitche pres verejne REST API Gravity Spy Tools (bez prihlaseni) a volitelne zalozi verejnou Zoo Collection pres panoptes_client. Zooniverse prihlaseni jako secret pole primo ve formulari transformace (ne Global Settings - viz AA-12339).",
+  "Id": "9ad1e370-665e-4c08-a198-d3cc63e4169c",
+  "ParentId": "5ee58a70-8f81-49eb-af26-6cb32c5d2f7d",
+  "ScriptType": "Python",
+  "ScriptFile": "script.py",
+  "DockerScriptPath": "/",
+  "DockerScriptName": "script.py",
+  "ReplaceParametersInScript": false,
+  "ReplaceVariablesInScript": true,
+  "ParameterStructureFile": "parameters.json",
+  "VariablesFile": "variables.json",
+  "ParameterUsageType": "Environment",
+  "DockerParameterFilePath": null,
+  "DockerParameterFileName": null,
+  "Dockerfile": "Dockerfile",
+  "IsScriptVisible": true,
+  "DockerImage": "ambicasro/aas-python:3.12.11",
+  "DockerWorkDir": "/",
+  "DockerRunCommand": [
+    "python",
+    "/script.py"
+  ],
+  "DockerRunVolumePath": "/run-data",
+  "ErrorFilter": [
+    "(^|[\\s\u0022:])error([\\s\u0022:]|$)",
+    "execution halted",
+    "your event was recorded in sentry",
+    "traceback \\(most recent call last\\)",
+    "^\\s*\\w*Error"
+  ],
+  "WarningFilter": [
+    "(^|[\\s\u0022:])warning([\\s\u0022:]|$)"
+  ]
+}

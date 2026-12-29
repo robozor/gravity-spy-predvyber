@@ -1,0 +1,10 @@
+{
+  "Id": "9f2a3ab4-4412-4353-b1a2-c44bc8ca9261",
+  "TransformationTemplateId": "74d8dddb-ac52-4f2c-ab1a-ee25dc05732b",
+  "TransformationTemplateVersionId": "0c11dad7-284a-4459-a465-dd27313f6e87",
+  "ScriptFile": "script.py",
+  "ParametersFile": null,
+  "Name": "raw_gravity_spy_import",
+  "Description": "Stahne H1_O1.csv ze Zenoda (DOI 10.5281/zenodo.5649212, CC BY 4.0) a zapise 1:1 jako raw_gravity_spy_classifications.",
+  "Version": "1.0.6"
+}

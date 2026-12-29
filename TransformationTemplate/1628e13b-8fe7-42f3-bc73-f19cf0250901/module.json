@@ -1,0 +1,10 @@
+{
+  "Id": "1628e13b-8fe7-42f3-bc73-f19cf0250901",
+  "Name": "Csv to PostgreSQL data connector",
+  "Description": "CSV-PostgreSQL Data connector",
+  "DockerRepository": "",
+  "IsSystem": true,
+  "Version": "2.0.6",
+  "StorePackageId": "019bb0f9-6d88-74ad-9100-9e2262ee3544",
+  "Tags": []
+}

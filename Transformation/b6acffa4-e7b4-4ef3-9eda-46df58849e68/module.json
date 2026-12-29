@@ -1,0 +1,10 @@
+{
+  "Id": "b6acffa4-e7b4-4ef3-9eda-46df58849e68",
+  "TransformationTemplateId": "3e5d4a43-c131-4292-a1b1-285566ec3e0f",
+  "TransformationTemplateVersionId": "c00927c6-43e1-4c0a-9f70-e3194e469245",
+  "ScriptFile": "script.sql",
+  "ParametersFile": "parameters.json",
+  "Name": "mart_glitch_kandidati",
+  "Description": "Prefiltruje stg_glitch_metrics: SNR \u003E 10 a entropie_norm \u003E 0.4. Prototyp dava ~0.8 % kandidatu (H1_O1: 15 305 -\u003E 122).",
+  "Version": "1.0.2"
+}

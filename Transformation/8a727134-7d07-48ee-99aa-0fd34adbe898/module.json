@@ -1,0 +1,10 @@
+{
+  "Id": "8a727134-7d07-48ee-99aa-0fd34adbe898",
+  "TransformationTemplateId": "5ee58a70-8f81-49eb-af26-6cb32c5d2f7d",
+  "TransformationTemplateVersionId": "9ad1e370-665e-4c08-a198-d3cc63e4169c",
+  "ScriptFile": "script.py",
+  "ParametersFile": "parameters.json",
+  "Name": "similarity_search_candidate",
+  "Description": "Produkcni transformace - secret pole primo na transformaci, pujde do workflow wfl_predvyber_glitchu.",
+  "Version": "3.0.2"
+}

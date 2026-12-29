@@ -1,0 +1,10 @@
+{
+  "Id": "2ec21f77-c4e7-4e19-b212-8dee1fcf2ee5",
+  "Name": "datarity-knowledge-index (clone)",
+  "Description": "Indexace znalostn\u00ED vrstvy projektu pro hled\u00E1n\u00ED podle v\u00FDznamu (model Qwen/Qwen3-Embedding-0.6B@97b0c614): vektory do kb_index a kb_index_item ve sch\u00E9matu projektu. Ru\u010Dn\u011B: cel\u00FD projekt nebo vybran\u00E9 zdroje; z asistenta: datarity_knowledge_index.",
+  "DockerRepository": "",
+  "IsSystem": true,
+  "Version": "0.0.1",
+  "StorePackageId": null,
+  "Tags": []
+}

@@ -1,0 +1,2202 @@
+{
+    "translations": {
+        "en": {
+            "Source": "Source"
+        },
+        "cs": {
+            "Source": "Zdroj",
+            "Import setting": "Nastavení importu",
+            "Loading method": "Způsob načtení",
+            "Choose whether to download the file from a public URL (http/https/ftp/ftps), from an authenticated SFTP server, or load it from the project's File Manager.": "Zvolte, zda se má soubor stáhnout z veřejné URL (http/https/ftp/ftps), ze serveru SFTP s ověřováním, nebo načíst ze správce souborů projektu.",
+            "Load from URL": "Načíst z URL",
+            "Load from SFTP server": "Načíst ze serveru SFTP",
+            "Load from File Manager": "Načíst ze správce souborů",
+            "File URI/URL": "URI/URL souboru",
+            "URL of the file to load. Accepted protocols are http, https, ftp, ftps. Archive files (gz, bz2, xz, zip) are automatically uncompressed.": "URL souboru, který se má načíst. Podporované protokoly jsou http, https, ftp a ftps. Archivy (gz, bz2, xz, zip) se automaticky rozbalí.",
+            "Source file": "Zdrojový soubor",
+            "Select the file from the project's File Manager. Files ending in .gz, .bz2, .xz, or .zip will be automatically uncompressed.": "Vyberte soubor ze správce souborů projektu. Soubory s příponou .gz, .bz2, .xz nebo .zip se automaticky rozbalí.",
+            "SFTP remote path": "Vzdálená cesta SFTP",
+            "Path on the SFTP server. For a single file, the full path to the file (e.g. /export/orders.csv). For multiple files, a path to a directory (all .csv files are imported) or to a .zip archive. An absolute path must start with '/'.": "Cesta na serveru SFTP. Pro jeden soubor zadejte úplnou cestu k souboru (např. /export/orders.csv). Pro více souborů zadejte cestu ke složce (naimportují se všechny soubory .csv) nebo k archivu .zip. Absolutní cesta musí začínat znakem '/'.",
+            "Multiple files source": "Zdroj s více soubory",
+            "Specify whether the source is a single file or multiple files.": "Určete, zda je zdrojem jeden soubor, nebo více souborů.",
+            "Multiple files in source": "Více souborů ve zdroji",
+            "Source is a single file": "Zdrojem je jeden soubor",
+            "Multiple files with different structure": "Více souborů s různou strukturou",
+            "Files import strategy": "Strategie importu souborů",
+            "Strategy for importing structured files.": "Strategie importu strukturovaných souborů.",
+            "Only one file from directory. Specify below.": "Jen jeden soubor ze složky. Zadejte ho níže.",
+            "Import only files that match the user regex. Must be specified in the next input.": "Importovat jen soubory, které odpovídají zadanému regulárnímu výrazu. Ten se zadává v dalším poli.",
+            "All files will be imported. Each will create new table.": "Naimportují se všechny soubory. Každý vytvoří novou tabulku.",
+            "Regex for files": "Regulární výraz pro soubory",
+            "Enter the regular expression to match valid file names. E.g., '^.*_final\\.csv$', which filters only CSV files ending with '_final.csv'.": "Zadejte regulární výraz, kterému musí odpovídat názvy souborů. Např. '^.*_final\\.csv$' vybere jen soubory CSV končící na '_final.csv'.",
+            "Name of file to import": "Název souboru k importu",
+            "Specify a name of file which you want to import from multiple file directory.": "Zadejte název souboru, který chcete naimportovat ze složky s více soubory.",
+            "Maximum number of rows to read in source file": "Maximální počet řádků načtených ze zdrojového souboru",
+            "Applies only to a single file. Optional; if not set, all rows are read.": "Platí jen pro jeden soubor. Nepovinné; pokud není nastaveno, načtou se všechny řádky.",
+            "SFTP connection settings": "Nastavení připojení SFTP",
+            "Host": "Hostitel",
+            "Hostname or IP address of the SFTP server, without protocol prefix (e.g. files.example.com).": "Název hostitele nebo IP adresa serveru SFTP, bez předpony protokolu (např. files.example.com).",
+            "Port": "Port",
+            "TCP port of the SFTP server. Default is 22.": "TCP port serveru SFTP. Výchozí je 22.",
+            "Username": "Uživatelské jméno",
+            "Login name on the SFTP server.": "Přihlašovací jméno na serveru SFTP.",
+            "Authentication method": "Způsob ověřování",
+            "How to authenticate against the SFTP server.": "Způsob ověření vůči serveru SFTP.",
+            "Username & password": "Uživatelské jméno a heslo",
+            "Username & private key": "Uživatelské jméno a soukromý klíč",
+            "Username, password & private key": "Uživatelské jméno, heslo a soukromý klíč",
+            "Password": "Heslo",
+            "Password for the SFTP server. Stored as a secret and never included in exports.": "Heslo k serveru SFTP. Ukládá se jako secret a nikdy není součástí exportů.",
+            "Verify server host key": "Ověřit klíč hostitele serveru",
+            "Verify the server host key. With 'Verify' set a fingerprint below, or rely on the server already being in ~/.ssh/known_hosts. 'Do not verify' accepts the server key on first use (trust on first use).": "Ověření klíče hostitele serveru. S volbou 'Ověřit klíč hostitele' zadejte níže otisk, nebo spoléhejte na to, že server už je v ~/.ssh/known_hosts. Volba 'Neověřovat' přijme klíč serveru při prvním použití (trust on first use).",
+            "Verify host key": "Ověřit klíč hostitele",
+            "Do not verify (trust on first use)": "Neověřovat (důvěřovat při prvním použití)",
+            "Server host key fingerprint": "Otisk klíče hostitele serveru",
+            "Optional. SHA256 fingerprint of the server host key to pin it (e.g. SHA256:abc123...). When set, the server identity is strictly verified. Obtain it with: ssh-keyscan -p <port> <host> | ssh-keygen -lf -.": "Volitelné. Otisk SHA256 klíče hostitele serveru, kterým se server pevně ověří (např. SHA256:abc123...). Pokud je vyplněný, identita serveru se striktně ověřuje. Získáte ho příkazem: ssh-keyscan -p <port> <host> | ssh-keygen -lf -.",
+            "Private key source": "Zdroj soukromého klíče",
+            "Provide the private key by pasting its contents, or by selecting a key file from the project's File Manager.": "Soukromý klíč zadejte vložením jeho obsahu, nebo vyberte soubor s klíčem ze správce souborů projektu.",
+            "Paste key contents": "Vložit obsah klíče",
+            "Load key from File Manager": "Načíst klíč ze správce souborů",
+            "Private key passphrase": "Heslo soukromého klíče",
+            "Optional. Passphrase protecting the private key. Leave empty for an unencrypted key.": "Volitelné. Heslo, které chrání soukromý klíč. U nešifrovaného klíče ponechte prázdné.",
+            "Private key": "Soukromý klíč",
+            "Paste the full PEM/OpenSSH private key (including the BEGIN/END lines).": "Vložte celý soukromý klíč PEM/OpenSSH (včetně řádků BEGIN/END).",
+            "Private key file": "Soubor se soukromým klíčem",
+            "Select the private key file from the project's File Manager (requires an API_TOKEN in the transformation variables).": "Vyberte soubor se soukromým klíčem ze správce souborů projektu (vyžaduje API_TOKEN v proměnných transformace).",
+            "File setting": "Nastavení souboru",
+            "Type of encoding of source file": "Typ kódování zdrojového souboru",
+            "Guess the encoding of source file.": "Odhadnout kódování zdrojového souboru.",
+            "Known encoding of source file. Specify in next field.": "Známé kódování zdrojového souboru. Zadejte ho v dalším poli.",
+            "Define encoding of source file": "Zadejte kódování zdrojového souboru",
+            "Required if known encoding is selected in previous field.": "Povinné, pokud je v předchozím poli vybráno známé kódování.",
+            "Delimiter": "Oddělovač",
+            "Comma (,)": "Čárka (,)",
+            "Semicolon (;)": "Středník (;)",
+            "Character used to quote strings in source file": "Znak pro uvozování řetězců ve zdrojovém souboru",
+            "Double quote (\")": "Dvojité uvozovky (\")",
+            "Single quote (')": "Jednoduché uvozovky (')",
+            "Number of rows to skip": "Počet řádků k přeskočení",
+            "Number of rows to skip before reading data. Default is 0. With multiple files, the same value applies to all of them.": "Počet řádků, které se přeskočí před načtením dat. Výchozí je 0. U více souborů platí stejná hodnota pro všechny.",
+            "Define comments in source file": "Zadejte komentáře ve zdrojovém souboru",
+            "Leave empty to not consider comments. Otherwise, enter the string that marks comments in the source file. Lines containing it are ignored after the skipped rows.": "Pokud komentáře nechcete zohlednit, ponechte prázdné. Jinak zadejte řetězec, který ve zdrojovém souboru označuje komentáře. Řádky s ním se ignorují až po přeskočení řádků.",
+            "Header in input file": "Záhlaví ve vstupním souboru",
+            "Input file(s) have a header with column names": "Vstupní soubor/soubory mají záhlaví s názvy sloupců",
+            "Input file(s) have no header": "Vstupní soubor/soubory nemají záhlaví",
+            "Column names": "Názvy sloupců",
+            "Settings for column names of input files.": "Nastavení názvů sloupců vstupních souborů.",
+            "Raw data (Existing table structure with update/upsert strategy)": "Nezpracovaná data (struktura existující tabulky se strategií update/upsert)",
+            "Create automatic column names (X1, X2, X3, ...)": "Vytvořit automatické názvy sloupců (X1, X2, X3, ...)",
+            "Create custom column names – specify names below": "Vytvořit vlastní názvy sloupců – zadejte je níže",
+            "Use first row as column names": "Použít první řádek jako názvy sloupců",
+            "Rename to automatic column names (X1, X2, X3, ...)": "Přejmenovat na automatické názvy sloupců (X1, X2, X3, ...)",
+            "Rename to custom column names – specify names below": "Přejmenovat na vlastní názvy sloupců – zadejte je níže",
+            "Column types": "Typy sloupců",
+            "If automatic detection, all column types will be inferred from guess_max rows of the input. With CUSTOM Column specifications every column type must be specified.": "Při automatické detekci se typy všech sloupců odvodí z prvních guess_max řádků vstupu. U vlastní specifikace sloupců (CUSTOM) je nutné zadat typ každého sloupce.",
+            "Automatically detect column type": "Automaticky detekovat typ sloupců",
+            "Custom - specify below": "Vlastní – zadejte níže",
+            "If automatic detection, all column types will be inferred from guess_max rows of the input.": "Při automatické detekci se typy všech sloupců odvodí z prvních guess_max řádků vstupu.",
+            "Custom column names editor": "Editor vlastních názvů sloupců",
+            "Column position": "Pozice sloupce",
+            "Custom column name": "Vlastní název sloupce",
+            "Enter the position of the column in the source file.": "Zadejte pozici sloupce ve zdrojovém souboru.",
+            "Custom column names": "Vlastní názvy sloupců",
+            "Enter column name. Name must be specified for every column in source file.": "Zadejte název sloupce. Název musí být zadán pro každý sloupec zdrojového souboru.",
+            "Custom column types editor": "Editor vlastních typů sloupců",
+            "Column data type": "Datový typ sloupce",
+            "Column data type format": "Formát datového typu sloupce",
+            "Custom column types": "Vlastní typy sloupců",
+            "Character": "Text (character)",
+            "Integer": "Celé číslo (integer)",
+            "Number": "Číslo (number)",
+            "Double": "Desetinné číslo (double)",
+            "Logical": "Logická hodnota (logical)",
+            "Factor": "Faktor (factor)",
+            "Date": "Datum",
+            "Date time": "Datum a čas",
+            "Time": "Čas",
+            "Guess": "Odhadnout (guess)",
+            "Skip": "Přeskočit (skip)",
+            "Specify the custom column type for each column.": "Zadejte vlastní typ pro každý sloupec.",
+            "Custom column types format": "Formát vlastních typů sloupců",
+            "For Date, Date Time and Time you can specify format in brackets (%d-%m-%Y), (%H:%M:%S).": "U typů Datum, Datum a čas a Čas můžete formát zadat v závorkách (%d-%m-%Y), (%H:%M:%S).",
+            "Custom names & types editor": "Editor vlastních názvů a typů",
+            "Enter column name.": "Zadejte název sloupce.",
+            "Advanced setting": "Rozšířené nastavení",
+            "File name column": "Sloupec s názvem souboru",
+            "Column has to be specified if included.": "Pokud se sloupec přidává, je nutné ho zadat.",
+            "Add column with file name to database table": "Přidat do databázové tabulky sloupec s názvem souboru",
+            "Do not add column": "Nepřidávat sloupec",
+            "Filename column name": "Název sloupce s názvem souboru",
+            "Specify column name for file name. Default value is 'file'": "Zadejte název sloupce pro název souboru. Výchozí hodnota je 'file'",
+            "File path column": "Sloupec s cestou k souboru",
+            "Add column with file path to database table": "Přidat do databázové tabulky sloupec s cestou k souboru",
+            "File path column name": "Název sloupce s cestou k souboru",
+            "Specify column name for file path. Default value is 'path'": "Zadejte název sloupce pro cestu k souboru. Výchozí hodnota je 'path'",
+            "Error handling": "Zpracování chyb",
+            "Choose what happens when a file fails to import due to an error.": "Zvolte, co se stane, když import souboru selže kvůli chybě.",
+            "Stop on error — do not update the table": "Zastavit při chybě – neaktualizovat tabulku",
+            "Skip files with errors and continue": "Přeskočit soubory s chybami a pokračovat",
+            "Skip files with errors and copy them to a directory (specify below)": "Přeskočit soubory s chybami a zkopírovat je do složky (zadejte níže)",
+            "Specify path for storing files with errors": "Zadejte cestu pro ukládání souborů s chybami",
+            "Path for storing files with errors. Required if ERROR_FILE_HANDLER is set to STORE.": "Cesta pro ukládání souborů s chybami. Povinné, pokud je ERROR_FILE_HANDLER nastaveno na STORE.",
+            "Warning handling": "Zpracování varování",
+            "Choose what happens when a file triggers a warning during import (e.g. unparseable rows).": "Zvolte, co se stane, když soubor při importu vyvolá varování (např. řádky, které nelze zpracovat).",
+            "Stop on warning — do not update the table": "Zastavit při varování – neaktualizovat tabulku",
+            "Skip files with warnings and continue": "Přeskočit soubory s varováními a pokračovat",
+            "Skip files with warnings and copy them to a directory (specify below)": "Přeskočit soubory s varováními a zkopírovat je do složky (zadejte níže)",
+            "Specify path for storing files with warnings": "Zadejte cestu pro ukládání souborů s varováními",
+            "Path for storing files with warnings. Required if WARNING_FILE_HANDLER is set to STORE.": "Cesta pro ukládání souborů s varováními. Povinné, pokud je WARNING_FILE_HANDLER nastaveno na STORE.",
+            "Destination": "Cíl",
+            "Destination PostgreSQL connection setting": "Nastavení cílového připojení PostgreSQL",
+            "Environment to store data": "Prostředí pro uložení dat",
+            "Current environment": "Aktuální prostředí",
+            "Choose from possible environments": "Vybrat z dostupných prostředí",
+            "Define which environment to use": "Určete, které prostředí se má použít",
+            "Select the environment where the data will be stored. Only environments with the PostgreSQL driver that you have rights to are available.": "Vyberte prostředí, do kterého se data uloží. K dispozici jsou jen prostředí s ovladačem PostgreSQL, ke kterým máte oprávnění.",
+            "Settings for storing data": "Nastavení ukládání dat",
+            "Update strategy": "Strategie aktualizace",
+            "Select the strategy for updating the table.": "Vyberte strategii aktualizace tabulky.",
+            "Drop and recreate table and insert data": "Smazat a znovu vytvořit tabulku a vložit data",
+            "Truncate table and insert data": "Vyprázdnit tabulku a vložit data",
+            "Append rows to existing table": "Přidat řádky do existující tabulky",
+            "Update data in table and insert if it doesn't exist": "Aktualizovat data v tabulce a vložit, pokud neexistují",
+            "Update existing rows in table if it exists (Only update)": "Aktualizovat existující řádky v tabulce (jen aktualizace)",
+            "Choose whether to enter a schema and table name manually or select an existing table from the database.": "Zvolte, zda zadat název schématu a tabulky ručně, nebo vybrat existující tabulku z databáze.",
+            "Enter schema and table name": "Zadat schéma a název tabulky",
+            "Select from existing tables": "Vybrat z existujících tabulek",
+            "Use the transformation's own schema": "Použít vlastní schéma transformace",
+            "Schema": "Schéma",
+            "Name of the schema in the database where the data will be stored.": "Název schématu v databázi, do kterého se data uloží.",
+            "Table name": "Název tabulky",
+            "Name of the table in schema where the data will be stored.": "Název tabulky ve schématu, do které se data uloží.",
+            "Name of the table in the transformation's own schema where the data will be stored.": "Název tabulky ve vlastním schématu transformace, do které se data uloží.",
+            "Unified prefix for table names": "Jednotná předpona názvů tabulek",
+            "Specify a unified prefix for all tables created from structured files. Must be specified with special characters ('-' or '_', e.g. 'prefix-', 'prefix_'). Leave empty for no prefix.": "Zadejte jednotnou předponu pro všechny tabulky vytvořené ze strukturovaných souborů. Musí končit speciálním znakem ('-' nebo '_', např. 'prefix-', 'prefix_'). Pokud předponu nechcete, ponechte pole prázdné.",
+            "Select table": "Vyberte tabulku",
+            "Select table where to store the data. Only one is allowed.": "Vyberte tabulku, do které se data uloží. Povolená je jen jedna.",
+            "Identifier column": "Identifikační sloupec",
+            "Name of the column used to match existing rows (must contain unique values). If you use custom column names, enter the renamed column name.": "Název sloupce, podle kterého se párují existující řádky (musí obsahovat jedinečné hodnoty). Pokud používáte vlastní názvy sloupců, zadejte přejmenovaný název sloupce.",
+            "Identifier columns": "Identifikační sloupce",
+            "Column names used to match existing rows, one per file, separated by commas. Must contain unique values. Order must match the order of imported files (e.g., id, order_id).": "Názvy sloupců, podle kterých se párují existující řádky, jeden pro každý soubor, oddělené čárkami. Musí obsahovat jedinečné hodnoty. Pořadí musí odpovídat pořadí importovaných souborů (např. id, order_id)."
+        }
+    },
+    "secrets": [
+        {
+            "dataField": "SFTP_PASSWORD",
+            "label": "SFTP password"
+        },
+        {
+            "dataField": "SFTP_PRIVATE_KEY",
+            "label": "SFTP private key"
+        },
+        {
+            "dataField": "SFTP_PRIVATE_KEY_PASSPHRASE",
+            "label": "SFTP private key passphrase"
+        }
+    ],
+    "structure": [
+        {
+            "label": "Source",
+            "visible": true,
+            "form": {
+                "colCount": 4,
+                "items": [
+                    {
+                        "itemType": "group",
+                        "visible": true,
+                        "label": "Import setting",
+                        "colSpan": 4,
+                        "colCount": 4,
+                        "items": [
+                            {
+                                "itemType": "input",
+                                "label": "Loading method",
+                                "dataField": "LOADING_TYPE",
+                                "description": "Choose whether to download the file from a public URL (http/https/ftp/ftps), from an authenticated SFTP server, or load it from the project's File Manager.",
+                                "type": "select",
+                                "defaultValue": "URL",
+                                "options": [
+                                    {
+                                        "value": "URL",
+                                        "label": "Load from URL"
+                                    },
+                                    {
+                                        "value": "SFTP",
+                                        "label": "Load from SFTP server"
+                                    },
+                                    {
+                                        "value": "FILE",
+                                        "label": "Load from File Manager"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "File URI/URL",
+                                "dataField": "SOURCE_URI_URL",
+                                "type": "text",
+                                "description": "URL of the file to load. Accepted protocols are http, https, ftp, ftps. Archive files (gz, bz2, xz, zip) are automatically uncompressed.",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    "LOADING_TYPE",
+                                    "=",
+                                    "URL"
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Source file",
+                                "dataField": "SOURCE_URI_FILE",
+                                "type": "file",
+                                "description": "Select the file from the project's File Manager. Files ending in .gz, .bz2, .xz, or .zip will be automatically uncompressed.",
+                                "accept": [
+                                    ".csv",
+                                    ".zip",
+                                    ".gz",
+                                    ".bz2",
+                                    ".xz"
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    "LOADING_TYPE",
+                                    "=",
+                                    "FILE"
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "SFTP remote path",
+                                "dataField": "SOURCE_URI_SFTP",
+                                "type": "text",
+                                "description": "Path on the SFTP server. For a single file, the full path to the file (e.g. /export/orders.csv). For multiple files, a path to a directory (all .csv files are imported) or to a .zip archive. An absolute path must start with '/'.",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    "LOADING_TYPE",
+                                    "=",
+                                    "SFTP"
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "visible": true,
+                                "label": "Multiple files source",
+                                "dataField": "MULTIPLE_FILES",
+                                "description": "Specify whether the source is a single file or multiple files.",
+                                "type": "select",
+                                "defaultValue": "FALSE",
+                                "options": [
+                                    {
+                                        "value": "TRUE",
+                                        "label": "Multiple files in source"
+                                    },
+                                    {
+                                        "value": "FALSE",
+                                        "label": "Source is a single file"
+                                    },
+                                    {
+                                        "value": "STRUCTURED",
+                                        "label": "Multiple files with different structure"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 4
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Files import strategy",
+                                "dataField": "STRUCTURED_FILES",
+                                "description": "Strategy for importing structured files.",
+                                "type": "select",
+                                "defaultValue": "ALL_FILES",
+                                "options": [
+                                    {
+                                        "value": "ONE_FILE",
+                                        "label": "Only one file from directory. Specify below."
+                                    },
+                                    {
+                                        "value": "FILES_MATCH_REGEX",
+                                        "label": "Import only files that match the user regex. Must be specified in the next input."
+                                    },
+                                    {
+                                        "value": "ALL_FILES",
+                                        "label": "All files will be imported. Each will create new table."
+                                    }
+                                ],
+                                "visible": [
+                                    "MULTIPLE_FILES",
+                                    "=",
+                                    "STRUCTURED"
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 4
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Regex for files",
+                                "dataField": "FILES_REGEX",
+                                "description": "Enter the regular expression to match valid file names. E.g., '^.*_final\\.csv$', which filters only CSV files ending with '_final.csv'.",
+                                "type": "text",
+                                "visible": [
+                                    "STRUCTURED_FILES",
+                                    "=",
+                                    "FILES_MATCH_REGEX"
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 4
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Name of file to import",
+                                "dataField": "IMPORT_FILE_NAME",
+                                "description": "Specify a name of file which you want to import from multiple file directory.",
+                                "type": "text",
+                                "visible": [
+                                    "STRUCTURED_FILES",
+                                    "=",
+                                    "ONE_FILE"
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 4
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Maximum number of rows to read in source file",
+                                "dataField": "N_MAX",
+                                "description": "Applies only to a single file. Optional; if not set, all rows are read.",
+                                "type": "number",
+                                "visible": [
+                                    "MULTIPLE_FILES",
+                                    "=",
+                                    "FALSE"
+                                ],
+                                "colSpan": 4
+                            }
+                        ]
+                    },
+                    {
+                        "itemType": "group",
+                        "label": "SFTP connection settings",
+                        "colSpan": 4,
+                        "colCount": 4,
+                        "visible": [
+                            "LOADING_TYPE",
+                            "=",
+                            "SFTP"
+                        ],
+                        "items": [
+                            {
+                                "itemType": "input",
+                                "label": "Host",
+                                "dataField": "SFTP_HOST",
+                                "type": "text",
+                                "description": "Hostname or IP address of the SFTP server, without protocol prefix (e.g. files.example.com).",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Port",
+                                "dataField": "SFTP_PORT",
+                                "type": "number",
+                                "defaultValue": "22",
+                                "description": "TCP port of the SFTP server. Default is 22.",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Username",
+                                "dataField": "SFTP_USERNAME",
+                                "type": "text",
+                                "description": "Login name on the SFTP server.",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Authentication method",
+                                "dataField": "SFTP_AUTH_METHOD",
+                                "type": "select",
+                                "defaultValue": "PASSWORD",
+                                "description": "How to authenticate against the SFTP server.",
+                                "options": [
+                                    {
+                                        "value": "PASSWORD",
+                                        "label": "Username & password"
+                                    },
+                                    {
+                                        "value": "KEY",
+                                        "label": "Username & private key"
+                                    },
+                                    {
+                                        "value": "PASSWORD_KEY",
+                                        "label": "Username, password & private key"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Password",
+                                "dataField": "SFTP_PASSWORD",
+                                "type": "text",
+                                "isPassword": true,
+                                "description": "Password for the SFTP server. Stored as a secret and never included in exports.",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "SFTP_AUTH_METHOD",
+                                        "=",
+                                        "PASSWORD"
+                                    ],
+                                    "Or",
+                                    [
+                                        "SFTP_AUTH_METHOD",
+                                        "=",
+                                        "PASSWORD_KEY"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Verify server host key",
+                                "dataField": "SFTP_VERIFY_HOST",
+                                "type": "select",
+                                "defaultValue": "FALSE",
+                                "description": "Verify the server host key. With 'Verify' set a fingerprint below, or rely on the server already being in ~/.ssh/known_hosts. 'Do not verify' accepts the server key on first use (trust on first use).",
+                                "options": [
+                                    {
+                                        "value": "TRUE",
+                                        "label": "Verify host key"
+                                    },
+                                    {
+                                        "value": "FALSE",
+                                        "label": "Do not verify (trust on first use)"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Server host key fingerprint",
+                                "dataField": "SFTP_HOST_FINGERPRINT",
+                                "type": "text",
+                                "description": "Optional. SHA256 fingerprint of the server host key to pin it (e.g. SHA256:abc123...). When set, the server identity is strictly verified. Obtain it with: ssh-keyscan -p <port> <host> | ssh-keygen -lf -.",
+                                "visible": [
+                                    "SFTP_VERIFY_HOST",
+                                    "=",
+                                    "TRUE"
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Private key source",
+                                "dataField": "SFTP_KEY_SOURCE",
+                                "type": "select",
+                                "defaultValue": "PASTE",
+                                "description": "Provide the private key by pasting its contents, or by selecting a key file from the project's File Manager.",
+                                "options": [
+                                    {
+                                        "value": "PASTE",
+                                        "label": "Paste key contents"
+                                    },
+                                    {
+                                        "value": "FILE",
+                                        "label": "Load key from File Manager"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "SFTP_AUTH_METHOD",
+                                        "=",
+                                        "KEY"
+                                    ],
+                                    "Or",
+                                    [
+                                        "SFTP_AUTH_METHOD",
+                                        "=",
+                                        "PASSWORD_KEY"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Private key passphrase",
+                                "dataField": "SFTP_PRIVATE_KEY_PASSPHRASE",
+                                "type": "text",
+                                "isPassword": true,
+                                "description": "Optional. Passphrase protecting the private key. Leave empty for an unencrypted key.",
+                                "visible": [
+                                    [
+                                        "SFTP_AUTH_METHOD",
+                                        "=",
+                                        "KEY"
+                                    ],
+                                    "Or",
+                                    [
+                                        "SFTP_AUTH_METHOD",
+                                        "=",
+                                        "PASSWORD_KEY"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Private key",
+                                "dataField": "SFTP_PRIVATE_KEY",
+                                "type": "text",
+                                "multipleRows": true,
+                                "rows": 8,
+                                "description": "Paste the full PEM/OpenSSH private key (including the BEGIN/END lines).",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        [
+                                            "SFTP_AUTH_METHOD",
+                                            "=",
+                                            "KEY"
+                                        ],
+                                        "Or",
+                                        [
+                                            "SFTP_AUTH_METHOD",
+                                            "=",
+                                            "PASSWORD_KEY"
+                                        ]
+                                    ],
+                                    "And",
+                                    [
+                                        "SFTP_KEY_SOURCE",
+                                        "=",
+                                        "PASTE"
+                                    ]
+                                ],
+                                "colSpan": 4
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Private key file",
+                                "dataField": "SFTP_PRIVATE_KEY_FILE",
+                                "type": "file",
+                                "description": "Select the private key file from the project's File Manager (requires an API_TOKEN in the transformation variables).",
+                                "accept": [
+                                    ".pem",
+                                    ".key",
+                                    ".ppk",
+                                    ".openssh",
+                                    ".rsa",
+                                    ".ed25519"
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        [
+                                            "SFTP_AUTH_METHOD",
+                                            "=",
+                                            "KEY"
+                                        ],
+                                        "Or",
+                                        [
+                                            "SFTP_AUTH_METHOD",
+                                            "=",
+                                            "PASSWORD_KEY"
+                                        ]
+                                    ],
+                                    "And",
+                                    [
+                                        "SFTP_KEY_SOURCE",
+                                        "=",
+                                        "FILE"
+                                    ]
+                                ],
+                                "colSpan": 4
+                            }
+                        ]
+                    },
+                    {
+                        "itemType": "group",
+                        "visible": true,
+                        "label": "File setting",
+                        "colSpan": 4,
+                        "colCount": 4,
+                        "items": [
+                            {
+                                "itemType": "input",
+                                "label": "Type of encoding of source file",
+                                "dataField": "SOURCE_ENCODING_TYPE",
+                                "type": "select",
+                                "defaultValue": "AUTO",
+                                "options": [
+                                    {
+                                        "value": "AUTO",
+                                        "label": "Guess the encoding of source file."
+                                    },
+                                    {
+                                        "value": "OWN",
+                                        "label": "Known encoding of source file. Specify in next field."
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "empty",
+                                "colSpan": 2,
+                                "visible": [
+                                    "SOURCE_ENCODING_TYPE",
+                                    "=",
+                                    "AUTO"
+                                ]
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Define encoding of source file",
+                                "dataField": "SOURCE_ENCODING",
+                                "description": "Required if known encoding is selected in previous field.",
+                                "type": "text",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    "SOURCE_ENCODING_TYPE",
+                                    "=",
+                                    "OWN"
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Delimiter",
+                                "dataField": "SOURCE_DELIM",
+                                "type": "select",
+                                "defaultValue": ",",
+                                "options": [
+                                    {
+                                        "value": ",",
+                                        "label": "Comma (,)"
+                                    },
+                                    {
+                                        "value": ";",
+                                        "label": "Semicolon (;)"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Character used to quote strings in source file",
+                                "dataField": "SOURCE_QUOTE",
+                                "type": "select",
+                                "defaultValue": "\"",
+                                "options": [
+                                    {
+                                        "value": "\"",
+                                        "label": "Double quote (\")"
+                                    },
+                                    {
+                                        "value": "'",
+                                        "label": "Single quote (')"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Number of rows to skip",
+                                "dataField": "SKIP",
+                                "type": "number",
+                                "defaultValue": "0",
+                                "description": "Number of rows to skip before reading data. Default is 0. With multiple files, the same value applies to all of them.",
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Define comments in source file",
+                                "dataField": "SOURCE_COMMENTS",
+                                "description": "Leave empty to not consider comments. Otherwise, enter the string that marks comments in the source file. Lines containing it are ignored after the skipped rows.",
+                                "type": "text",
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Header in input file",
+                                "dataField": "HEADER",
+                                "type": "select",
+                                "defaultValue": "TRUE",
+                                "options": [
+                                    {
+                                        "value": "TRUE",
+                                        "label": "Input file(s) have a header with column names"
+                                    },
+                                    {
+                                        "value": "FALSE",
+                                        "label": "Input file(s) have no header"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 4
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Column names",
+                                "dataField": "COL_NAMES_NOHEADER",
+                                "type": "select",
+                                "defaultValue": "TRUE",
+                                "description": "Settings for column names of input files.",
+                                "options": [
+                                    {
+                                        "value": "TRUE",
+                                        "label": "Raw data (Existing table structure with update/upsert strategy)"
+                                    },
+                                    {
+                                        "value": "FALSE",
+                                        "label": "Create automatic column names (X1, X2, X3, ...)"
+                                    },
+                                    {
+                                        "value": "CUSTOM",
+                                        "label": "Create custom column names – specify names below"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "<>",
+                                        "ALL_FILES"
+                                    ],
+                                    "And",
+                                    [
+                                        "HEADER",
+                                        "=",
+                                        "FALSE"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Column names",
+                                "dataField": "COL_NAMES_NOHEADER",
+                                "type": "select",
+                                "defaultValue": "FALSE",
+                                "description": "Settings for column names of input files.",
+                                "options": [
+                                    {
+                                        "value": "TRUE",
+                                        "label": "Raw data (Existing table structure with update/upsert strategy)"
+                                    },
+                                    {
+                                        "value": "FALSE",
+                                        "label": "Create automatic column names (X1, X2, X3, ...)"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "=",
+                                        "ALL_FILES"
+                                    ],
+                                    "And",
+                                    [
+                                        "HEADER",
+                                        "=",
+                                        "FALSE"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Column names",
+                                "dataField": "COL_NAMES_HEADER",
+                                "type": "select",
+                                "defaultValue": "TRUE",
+                                "description": "Settings for column names of input files.",
+                                "options": [
+                                    {
+                                        "value": "TRUE",
+                                        "label": "Use first row as column names"
+                                    },
+                                    {
+                                        "value": "FALSE",
+                                        "label": "Rename to automatic column names (X1, X2, X3, ...)"
+                                    },
+                                    {
+                                        "value": "CUSTOM",
+                                        "label": "Rename to custom column names – specify names below"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "<>",
+                                        "ALL_FILES"
+                                    ],
+                                    "And",
+                                    [
+                                        "HEADER",
+                                        "=",
+                                        "TRUE"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Column names",
+                                "dataField": "COL_NAMES_HEADER",
+                                "type": "select",
+                                "defaultValue": "TRUE",
+                                "description": "Settings for column names of input files.",
+                                "options": [
+                                    {
+                                        "value": "TRUE",
+                                        "label": "Use first row as column names"
+                                    },
+                                    {
+                                        "value": "FALSE",
+                                        "label": "Rename to automatic column names (X1, X2, X3, ...)"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "=",
+                                        "ALL_FILES"
+                                    ],
+                                    "And",
+                                    [
+                                        "HEADER",
+                                        "=",
+                                        "TRUE"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Column types",
+                                "dataField": "COL_TYPES",
+                                "type": "select",
+                                "defaultValue": "NULL",
+                                "description": "If automatic detection, all column types will be inferred from guess_max rows of the input. With CUSTOM Column specifications every column type must be specified.",
+                                "options": [
+                                    {
+                                        "value": "NULL",
+                                        "label": "Automatically detect column type"
+                                    },
+                                    {
+                                        "value": "CUSTOM",
+                                        "label": "Custom - specify below"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "MULTIPLE_FILES",
+                                        "<>",
+                                        "STRUCTURED"
+                                    ],
+                                    "Or",
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "<>",
+                                        "ALL_FILES"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Column types",
+                                "dataField": "COL_TYPES",
+                                "type": "select",
+                                "defaultValue": "NULL",
+                                "description": "If automatic detection, all column types will be inferred from guess_max rows of the input.",
+                                "options": [
+                                    {
+                                        "value": "NULL",
+                                        "label": "Automatically detect column type"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "=",
+                                        "ALL_FILES"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Custom column names editor",
+                                "dataField": "GRID_DATA",
+                                "colSpan": 4,
+                                "type": "grid",
+                                "resetAfterAdd": true,
+                                "visible": [
+                                    [
+                                        [
+                                            "COL_NAMES_HEADER",
+                                            "=",
+                                            "CUSTOM"
+                                        ],
+                                        "Or",
+                                        [
+                                            "COL_NAMES_NOHEADER",
+                                            "=",
+                                            "CUSTOM"
+                                        ]
+                                    ],
+                                    "And",
+                                    [
+                                        "COL_TYPES",
+                                        "<>",
+                                        "CUSTOM"
+                                    ]
+                                ],
+                                "columns": [
+                                    {
+                                        "dataField": "COL_INDEX",
+                                        "caption": "Column position"
+                                    },
+                                    {
+                                        "dataField": "CUSTOM_COL_NAMES",
+                                        "caption": "Custom column name"
+                                    }
+                                ],
+                                "form": {
+                                    "colCount": 4,
+                                    "items": [
+                                        {
+                                            "itemType": "input",
+                                            "label": "Column position",
+                                            "dataField": "COL_INDEX",
+                                            "type": "number",
+                                            "description": "Enter the position of the column in the source file.",
+                                            "validation": [
+                                                {
+                                                    "type": "required"
+                                                }
+                                            ],
+                                            "colSpan": 1
+                                        },
+                                        {
+                                            "itemType": "input",
+                                            "label": "Custom column names",
+                                            "dataField": "CUSTOM_COL_NAMES",
+                                            "type": "text",
+                                            "description": "Enter column name. Name must be specified for every column in source file.",
+                                            "validation": [
+                                                {
+                                                    "type": "required"
+                                                }
+                                            ],
+                                            "colSpan": 3
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Custom column types editor",
+                                "dataField": "GRID_DATA",
+                                "colSpan": 4,
+                                "type": "grid",
+                                "resetAfterAdd": true,
+                                "visible": [
+                                    [
+                                        [
+                                            "COL_NAMES_HEADER",
+                                            "<>",
+                                            "CUSTOM"
+                                        ],
+                                        "And",
+                                        [
+                                            "COL_NAMES_NOHEADER",
+                                            "<>",
+                                            "CUSTOM"
+                                        ]
+                                    ],
+                                    "And",
+                                    [
+                                        "COL_TYPES",
+                                        "=",
+                                        "CUSTOM"
+                                    ]
+                                ],
+                                "columns": [
+                                    {
+                                        "dataField": "COL_INDEX",
+                                        "caption": "Column position"
+                                    },
+                                    {
+                                        "dataField": "CUSTOM_COL_TYPES",
+                                        "caption": "Column data type"
+                                    },
+                                    {
+                                        "dataField": "CUSTOM_COL_TYPES_FORMAT",
+                                        "caption": "Column data type format"
+                                    }
+                                ],
+                                "form": {
+                                    "colCount": 4,
+                                    "items": [
+                                        {
+                                            "itemType": "input",
+                                            "label": "Column position",
+                                            "dataField": "COL_INDEX",
+                                            "type": "number",
+                                            "description": "Enter the position of the column in the source file.",
+                                            "validation": [
+                                                {
+                                                    "type": "required"
+                                                }
+                                            ],
+                                            "colSpan": 1
+                                        },
+                                        {
+                                            "itemType": "input",
+                                            "label": "Custom column types",
+                                            "dataField": "CUSTOM_COL_TYPES",
+                                            "type": "select",
+                                            "options": [
+                                                {
+                                                    "value": "Character",
+                                                    "label": "Character"
+                                                },
+                                                {
+                                                    "value": "Integer",
+                                                    "label": "Integer"
+                                                },
+                                                {
+                                                    "value": "Number",
+                                                    "label": "Number"
+                                                },
+                                                {
+                                                    "value": "Double",
+                                                    "label": "Double"
+                                                },
+                                                {
+                                                    "value": "Logical",
+                                                    "label": "Logical"
+                                                },
+                                                {
+                                                    "value": "Factor",
+                                                    "label": "Factor"
+                                                },
+                                                {
+                                                    "value": "Date",
+                                                    "label": "Date"
+                                                },
+                                                {
+                                                    "value": "DateTime",
+                                                    "label": "Date time"
+                                                },
+                                                {
+                                                    "value": "Time",
+                                                    "label": "Time"
+                                                },
+                                                {
+                                                    "value": "Guess",
+                                                    "label": "Guess"
+                                                },
+                                                {
+                                                    "value": "Skip",
+                                                    "label": "Skip"
+                                                }
+                                            ],
+                                            "description": "Specify the custom column type for each column.",
+                                            "validation": [
+                                                {
+                                                    "type": "required"
+                                                }
+                                            ],
+                                            "colSpan": 2
+                                        },
+                                        {
+                                            "itemType": "input",
+                                            "dataField": "CUSTOM_COL_TYPES_FORMAT",
+                                            "type": "text",
+                                            "label": "Custom column types format",
+                                            "description": "For Date, Date Time and Time you can specify format in brackets (%d-%m-%Y), (%H:%M:%S).",
+                                            "visible": [
+                                                [
+                                                    "CUSTOM_COL_TYPES",
+                                                    "=",
+                                                    "Time"
+                                                ],
+                                                "Or",
+                                                [
+                                                    "CUSTOM_COL_TYPES",
+                                                    "=",
+                                                    "Date"
+                                                ],
+                                                "Or",
+                                                [
+                                                    "CUSTOM_COL_TYPES",
+                                                    "=",
+                                                    "DateTime"
+                                                ]
+                                            ],
+                                            "colSpan": 1
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Custom names & types editor",
+                                "dataField": "GRID_DATA",
+                                "colSpan": 4,
+                                "type": "grid",
+                                "resetAfterAdd": true,
+                                "visible": [
+                                    [
+                                        [
+                                            "COL_NAMES_HEADER",
+                                            "=",
+                                            "CUSTOM"
+                                        ],
+                                        "Or",
+                                        [
+                                            "COL_NAMES_NOHEADER",
+                                            "=",
+                                            "CUSTOM"
+                                        ]
+                                    ],
+                                    "And",
+                                    [
+                                        "COL_TYPES",
+                                        "=",
+                                        "CUSTOM"
+                                    ]
+                                ],
+                                "columns": [
+                                    {
+                                        "dataField": "COL_INDEX",
+                                        "caption": "Column position"
+                                    },
+                                    {
+                                        "dataField": "CUSTOM_COL_NAMES",
+                                        "caption": "Custom column name"
+                                    },
+                                    {
+                                        "dataField": "CUSTOM_COL_TYPES",
+                                        "caption": "Column data type"
+                                    },
+                                    {
+                                        "dataField": "CUSTOM_COL_TYPES_FORMAT",
+                                        "caption": "Column data type format"
+                                    }
+                                ],
+                                "form": {
+                                    "colCount": 4,
+                                    "items": [
+                                        {
+                                            "itemType": "input",
+                                            "label": "Column position",
+                                            "dataField": "COL_INDEX",
+                                            "type": "number",
+                                            "description": "Enter the position of the column in the source file.",
+                                            "validation": [
+                                                {
+                                                    "type": "required"
+                                                }
+                                            ],
+                                            "colSpan": 1
+                                        },
+                                        {
+                                            "itemType": "input",
+                                            "label": "Custom column names",
+                                            "dataField": "CUSTOM_COL_NAMES",
+                                            "type": "text",
+                                            "description": "Enter column name.",
+                                            "validation": [
+                                                {
+                                                    "type": "required"
+                                                }
+                                            ],
+                                            "colSpan": 1
+                                        },
+                                        {
+                                            "itemType": "input",
+                                            "label": "Custom column types",
+                                            "dataField": "CUSTOM_COL_TYPES",
+                                            "type": "select",
+                                            "options": [
+                                                {
+                                                    "value": "Character",
+                                                    "label": "Character"
+                                                },
+                                                {
+                                                    "value": "Integer",
+                                                    "label": "Integer"
+                                                },
+                                                {
+                                                    "value": "Number",
+                                                    "label": "Number"
+                                                },
+                                                {
+                                                    "value": "Double",
+                                                    "label": "Double"
+                                                },
+                                                {
+                                                    "value": "Logical",
+                                                    "label": "Logical"
+                                                },
+                                                {
+                                                    "value": "Factor",
+                                                    "label": "Factor"
+                                                },
+                                                {
+                                                    "value": "Date",
+                                                    "label": "Date"
+                                                },
+                                                {
+                                                    "value": "DateTime",
+                                                    "label": "Date time"
+                                                },
+                                                {
+                                                    "value": "Time",
+                                                    "label": "Time"
+                                                },
+                                                {
+                                                    "value": "Guess",
+                                                    "label": "Guess"
+                                                },
+                                                {
+                                                    "value": "Skip",
+                                                    "label": "Skip"
+                                                }
+                                            ],
+                                            "validation": [
+                                                {
+                                                    "type": "required"
+                                                }
+                                            ],
+                                            "colSpan": 1
+                                        },
+                                        {
+                                            "itemType": "input",
+                                            "dataField": "CUSTOM_COL_TYPES_FORMAT",
+                                            "type": "text",
+                                            "label": "Custom column types format",
+                                            "description": "For Date, Date Time and Time you can specify format in brackets (%d-%m-%Y), (%H:%M:%S).",
+                                            "visible": [
+                                                [
+                                                    "CUSTOM_COL_TYPES",
+                                                    "=",
+                                                    "Time"
+                                                ],
+                                                "Or",
+                                                [
+                                                    "CUSTOM_COL_TYPES",
+                                                    "=",
+                                                    "Date"
+                                                ],
+                                                "Or",
+                                                [
+                                                    "CUSTOM_COL_TYPES",
+                                                    "=",
+                                                    "DateTime"
+                                                ]
+                                            ],
+                                            "colSpan": 1
+                                        }
+                                    ]
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "itemType": "group",
+                        "label": "Advanced setting",
+                        "colSpan": 4,
+                        "colCount": 4,
+                        "visible": [
+                            [
+                                "MULTIPLE_FILES",
+                                "=",
+                                "TRUE"
+                            ],
+                            "Or",
+                            [
+                                [
+                                    "MULTIPLE_FILES",
+                                    "=",
+                                    "STRUCTURED"
+                                ],
+                                "And",
+                                [
+                                    "STRUCTURED_FILES",
+                                    "<>",
+                                    "ONE_FILE"
+                                ]
+                            ]
+                        ],
+                        "items": [
+                            {
+                                "itemType": "input",
+                                "label": "File name column",
+                                "dataField": "FILE_NAME_COL",
+                                "visible": true,
+                                "type": "select",
+                                "defaultValue": "FALSE",
+                                "description": "Column has to be specified if included.",
+                                "options": [
+                                    {
+                                        "value": "TRUE",
+                                        "label": "Add column with file name to database table"
+                                    },
+                                    {
+                                        "value": "FALSE",
+                                        "label": "Do not add column"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Filename column name",
+                                "dataField": "FILE_NAME_COL_NAME",
+                                "type": "text",
+                                "description": "Specify column name for file name. Default value is 'file'",
+                                "visible": [
+                                    "FILE_NAME_COL",
+                                    "=",
+                                    "TRUE"
+                                ],
+                                "defaultValue": "file",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "empty",
+                                "visible": [
+                                    [
+                                        "FILE_PATH_COL",
+                                        "=",
+                                        "TRUE"
+                                    ],
+                                    "And",
+                                    [
+                                        "FILE_NAME_COL",
+                                        "<>",
+                                        "TRUE"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "File path column",
+                                "visible": true,
+                                "dataField": "FILE_PATH_COL",
+                                "type": "select",
+                                "description": "Column has to be specified if included.",
+                                "defaultValue": "FALSE",
+                                "options": [
+                                    {
+                                        "value": "TRUE",
+                                        "label": "Add column with file path to database table"
+                                    },
+                                    {
+                                        "value": "FALSE",
+                                        "label": "Do not add column"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "File path column name",
+                                "dataField": "FILE_PATH_COL_NAME",
+                                "type": "text",
+                                "description": "Specify column name for file path. Default value is 'path'",
+                                "visible": [
+                                    "FILE_PATH_COL",
+                                    "=",
+                                    "TRUE"
+                                ],
+                                "defaultValue": "path",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "empty",
+                                "visible": [
+                                    [
+                                        "FILE_NAME_COL",
+                                        "=",
+                                        "TRUE"
+                                    ],
+                                    "And",
+                                    [
+                                        "FILE_PATH_COL",
+                                        "<>",
+                                        "TRUE"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Error handling",
+                                "dataField": "ERROR_FILE_HANDLER",
+                                "defaultValue": "STOP",
+                                "visible": true,
+                                "description": "Choose what happens when a file fails to import due to an error.",
+                                "type": "select",
+                                "options": [
+                                    {
+                                        "value": "STOP",
+                                        "label": "Stop on error — do not update the table"
+                                    },
+                                    {
+                                        "value": "SKIP",
+                                        "label": "Skip files with errors and continue"
+                                    },
+                                    {
+                                        "value": "STORE",
+                                        "label": "Skip files with errors and copy them to a directory (specify below)"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Specify path for storing files with errors",
+                                "dataField": "ERROR_FILE_PATH",
+                                "description": "Path for storing files with errors. Required if ERROR_FILE_HANDLER is set to STORE.",
+                                "type": "text",
+                                "visible": [
+                                    "ERROR_FILE_HANDLER",
+                                    "=",
+                                    "STORE"
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "empty",
+                                "visible": [
+                                    [
+                                        "ERROR_FILE_HANDLER",
+                                        "<>",
+                                        "STORE"
+                                    ],
+                                    "And",
+                                    [
+                                        "WARNING_FILE_HANDLER",
+                                        "=",
+                                        "STORE"
+                                    ]
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Warning handling",
+                                "dataField": "WARNING_FILE_HANDLER",
+                                "defaultValue": "STOP",
+                                "visible": true,
+                                "description": "Choose what happens when a file triggers a warning during import (e.g. unparseable rows).",
+                                "type": "select",
+                                "options": [
+                                    {
+                                        "value": "STOP",
+                                        "label": "Stop on warning — do not update the table"
+                                    },
+                                    {
+                                        "value": "SKIP",
+                                        "label": "Skip files with warnings and continue"
+                                    },
+                                    {
+                                        "value": "STORE",
+                                        "label": "Skip files with warnings and copy them to a directory (specify below)"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Specify path for storing files with warnings",
+                                "dataField": "WARNING_FILE_PATH",
+                                "description": "Path for storing files with warnings. Required if WARNING_FILE_HANDLER is set to STORE.",
+                                "type": "text",
+                                "visible": [
+                                    "WARNING_FILE_HANDLER",
+                                    "=",
+                                    "STORE"
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "label": "Destination",
+            "visible": true,
+            "form": {
+                "colCount": 1,
+                "dataFieldMappers": [
+                    {
+                        "type": "dataField",
+                        "dataField": "ACTIVE_ENVIRONMENT",
+                        "valueExpr": "@{environment}"
+                    }
+                ],
+                "items": [
+                    {
+                        "itemType": "group",
+                        "visible": true,
+                        "label": "Destination PostgreSQL connection setting",
+                        "colCount": 2,
+                        "items": [
+                            {
+                                "itemType": "input",
+                                "visible": true,
+                                "label": "Environment to store data",
+                                "dataField": "DESTINATION_ENVIRONMENT",
+                                "defaultValue": "ACTIVE",
+                                "type": "select",
+                                "options": [
+                                    {
+                                        "value": "ACTIVE",
+                                        "label": "Current environment"
+                                    },
+                                    {
+                                        "value": "CHOOSE",
+                                        "label": "Choose from possible environments"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "empty",
+                                "colSpan": 1,
+                                "visible": [
+                                    [
+                                        "DESTINATION_ENVIRONMENT",
+                                        "=",
+                                        "ACTIVE"
+                                    ]
+                                ]
+                            },
+                            {
+                                "itemType": "input",
+                                "visible": [
+                                    [
+                                        "DESTINATION_ENVIRONMENT",
+                                        "=",
+                                        "CHOOSE"
+                                    ]
+                                ],
+                                "label": "Define which environment to use",
+                                "dataField": "DESTINATION_ENVIRONMENT_CHOICE",
+                                "description": "Select the environment where the data will be stored. Only environments with the PostgreSQL driver that you have rights to are available.",
+                                "type": "apiSelect",
+                                "url": "/Environment/driver/PostgreSQL",
+                                "displayField": "name",
+                                "valueField": "name",
+                                "additionalFields": {
+                                    "id": "environmentID"
+                                },
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 1
+                            }
+                        ]
+                    },
+                    {
+                        "itemType": "group",
+                        "visible": true,
+                        "label": "Settings for storing data",
+                        "colCount": 2,
+                        "items": [
+                            {
+                                "itemType": "input",
+                                "label": "Update strategy",
+                                "dataField": "UPDATE_STRATEGY",
+                                "type": "select",
+                                "defaultValue": "DROP",
+                                "description": "Select the strategy for updating the table.",
+                                "options": [
+                                    {
+                                        "value": "DROP",
+                                        "label": "Drop and recreate table and insert data"
+                                    },
+                                    {
+                                        "value": "TRUNCATE",
+                                        "label": "Truncate table and insert data"
+                                    },
+                                    {
+                                        "value": "ADD",
+                                        "label": "Append rows to existing table"
+                                    },
+                                    {
+                                        "value": "UPSERT",
+                                        "label": "Update data in table and insert if it doesn't exist"
+                                    },
+                                    {
+                                        "value": "UPDATE",
+                                        "label": "Update existing rows in table if it exists (Only update)"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "visible": true,
+                                "label": "Destination",
+                                "dataField": "NEW_TABLE",
+                                "description": "Choose whether to enter a schema and table name manually or select an existing table from the database.",
+                                "type": "select",
+                                "options": [
+                                    {
+                                        "value": "TRUE",
+                                        "label": "Enter schema and table name"
+                                    },
+                                    {
+                                        "value": "FALSE",
+                                        "label": "Select from existing tables"
+                                    },
+                                    {
+                                        "value": "CURRENT",
+                                        "label": "Use the transformation's own schema"
+                                    }
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Schema",
+                                "dataField": "DESTINATION_SCHEMA",
+                                "type": "text",
+                                "description": "Name of the schema in the database where the data will be stored.",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "NEW_TABLE",
+                                        "=",
+                                        "TRUE"
+                                    ]
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Schema",
+                                "dataField": "DESTINATION_SCHEMA",
+                                "type": "apiSelect",
+                                "description": "Name of the schema in the database where the data will be stored.",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "NEW_TABLE",
+                                        "=",
+                                        "FALSE"
+                                    ],
+                                    "And",
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "=",
+                                        "ALL_FILES"
+                                    ],
+                                    "And",
+                                    [
+                                        "DESTINATION_ENVIRONMENT",
+                                        "=",
+                                        "ACTIVE"
+                                    ]
+                                ],
+                                "url": "/Project",
+                                "displayField": "name",
+                                "valueField": "name",
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Schema",
+                                "dataField": "DESTINATION_SCHEMA",
+                                "type": "apiSelect",
+                                "description": "Name of the schema in the database where the data will be stored.",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "NEW_TABLE",
+                                        "=",
+                                        "FALSE"
+                                    ],
+                                    "And",
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "=",
+                                        "ALL_FILES"
+                                    ],
+                                    "And",
+                                    [
+                                        "DESTINATION_ENVIRONMENT",
+                                        "=",
+                                        "CHOOSE"
+                                    ]
+                                ],
+                                "url": "/Project",
+                                "requestHeaders": {
+                                    "Environment": "@{environmentID}"
+                                },
+                                "displayField": "name",
+                                "valueField": "name",
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Table name",
+                                "dataField": "DESTINATION_TABLE",
+                                "type": "text",
+                                "description": "Name of the table in schema where the data will be stored.",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "NEW_TABLE",
+                                        "=",
+                                        "TRUE"
+                                    ],
+                                    "And",
+                                    [
+                                        [
+                                            "MULTIPLE_FILES",
+                                            "<>",
+                                            "STRUCTURED"
+                                        ],
+                                        "Or",
+                                        [
+                                            "STRUCTURED_FILES",
+                                            "<>",
+                                            "ALL_FILES"
+                                        ]
+                                    ]
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Table name",
+                                "dataField": "DESTINATION_TABLE_CURRENT",
+                                "type": "text",
+                                "description": "Name of the table in the transformation's own schema where the data will be stored.",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "visible": [
+                                    [
+                                        "NEW_TABLE",
+                                        "=",
+                                        "CURRENT"
+                                    ],
+                                    "And",
+                                    [
+                                        [
+                                            "MULTIPLE_FILES",
+                                            "<>",
+                                            "STRUCTURED"
+                                        ],
+                                        "Or",
+                                        [
+                                            "STRUCTURED_FILES",
+                                            "<>",
+                                            "ALL_FILES"
+                                        ]
+                                    ]
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Unified prefix for table names",
+                                "dataField": "TABLE_NAME_PREFIX",
+                                "type": "text",
+                                "description": "Specify a unified prefix for all tables created from structured files. Must be specified with special characters ('-' or '_', e.g. 'prefix-', 'prefix_'). Leave empty for no prefix.",
+                                "visible": [
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "=",
+                                        "ALL_FILES"
+                                    ]
+                                ],
+                                "colSpan": 1
+                            },
+                            {
+                                "itemType": "input",
+                                "visible": [
+                                    [
+                                        "NEW_TABLE",
+                                        "=",
+                                        "FALSE"
+                                    ],
+                                    "And",
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "<>",
+                                        "ALL_FILES"
+                                    ],
+                                    "And",
+                                    [
+                                        "DESTINATION_ENVIRONMENT",
+                                        "=",
+                                        "ACTIVE"
+                                    ]
+                                ],
+                                "label": "Select table",
+                                "description": "Select table where to store the data. Only one is allowed.",
+                                "dataField": "dest_table",
+                                "additionalFields": {
+                                    "scheme": "DESTINATION_SCHEMA",
+                                    "name": "DESTINATION_TABLE"
+                                },
+                                "type": "apiSelect",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "url": "/Warehouse/tables",
+                                "colSpan": 2,
+                                "displayField": "@{scheme}.@{name}",
+                                "valueField": "name"
+                            },
+                            {
+                                "itemType": "input",
+                                "visible": [
+                                    [
+                                        "NEW_TABLE",
+                                        "=",
+                                        "FALSE"
+                                    ],
+                                    "And",
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "<>",
+                                        "ALL_FILES"
+                                    ],
+                                    "And",
+                                    [
+                                        "DESTINATION_ENVIRONMENT",
+                                        "=",
+                                        "CHOOSE"
+                                    ]
+                                ],
+                                "label": "Select table",
+                                "description": "Select table",
+                                "dataField": "dest_table",
+                                "additionalFields": {
+                                    "scheme": "DESTINATION_SCHEMA",
+                                    "name": "DESTINATION_TABLE"
+                                },
+                                "type": "apiSelect",
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "url": "/Warehouse/tables",
+                                "requestHeaders": {
+                                    "Environment": "@{environmentID}"
+                                },
+                                "colSpan": 2,
+                                "displayField": "@{scheme}.@{name}",
+                                "valueField": "name"
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Identifier column",
+                                "dataField": "ID_COLUMN",
+                                "type": "text",
+                                "description": "Name of the column used to match existing rows (must contain unique values). If you use custom column names, enter the renamed column name.",
+                                "visible": [
+                                    [
+                                        [
+                                            "UPDATE_STRATEGY",
+                                            "=",
+                                            "UPSERT"
+                                        ],
+                                        "Or",
+                                        [
+                                            "UPDATE_STRATEGY",
+                                            "=",
+                                            "UPDATE"
+                                        ]
+                                    ],
+                                    "And",
+                                    [
+                                        "NEW_TABLE",
+                                        "=",
+                                        "TRUE"
+                                    ],
+                                    "And",
+                                    [
+                                        [
+                                            "MULTIPLE_FILES",
+                                            "<>",
+                                            "STRUCTURED"
+                                        ],
+                                        "Or",
+                                        [
+                                            "STRUCTURED_FILES",
+                                            "<>",
+                                            "ALL_FILES"
+                                        ]
+                                    ]
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            },
+                            {
+                                "itemType": "input",
+                                "label": "Identifier columns",
+                                "dataField": "ID_COLUMN_MULTIPLE",
+                                "type": "text",
+                                "description": "Column names used to match existing rows, one per file, separated by commas. Must contain unique values. Order must match the order of imported files (e.g., id, order_id).",
+                                "visible": [
+                                    [
+                                        [
+                                            "UPDATE_STRATEGY",
+                                            "=",
+                                            "UPSERT"
+                                        ],
+                                        "Or",
+                                        [
+                                            "UPDATE_STRATEGY",
+                                            "=",
+                                            "UPDATE"
+                                        ]
+                                    ],
+                                    "And",
+                                    [
+                                        "STRUCTURED_FILES",
+                                        "=",
+                                        "ALL_FILES"
+                                    ]
+                                ],
+                                "validation": [
+                                    {
+                                        "type": "required"
+                                    }
+                                ],
+                                "colSpan": 2
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

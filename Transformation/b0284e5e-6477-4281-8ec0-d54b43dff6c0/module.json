@@ -1,0 +1,10 @@
+{
+  "Id": "b0284e5e-6477-4281-8ec0-d54b43dff6c0",
+  "TransformationTemplateId": "2ec21f77-c4e7-4e19-b212-8dee1fcf2ee5",
+  "TransformationTemplateVersionId": "d72da236-26bb-4310-805e-100a20fc6716",
+  "ScriptFile": null,
+  "ParametersFile": "parameters.json",
+  "Name": "kb-index",
+  "Description": "Indexace znalostn\u00ED vrstvy projektu pro hled\u00E1n\u00ED podle v\u00FDznamu (Qwen3-Embedding-0.6B) \u2014 vektory do kb_index / kb_index_item.",
+  "Version": "1.0.0"
+}

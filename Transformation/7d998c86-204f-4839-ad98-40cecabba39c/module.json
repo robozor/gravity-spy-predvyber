@@ -1,0 +1,10 @@
+{
+  "Id": "7d998c86-204f-4839-ad98-40cecabba39c",
+  "TransformationTemplateId": "e1adc31b-32e9-4e30-b8fa-f737dc05eeff",
+  "TransformationTemplateVersionId": "5869d157-1844-4472-8fc0-a8dbb930ac23",
+  "ScriptFile": "script.py",
+  "ParametersFile": "parameters.json",
+  "Name": "similarity_search_mN8O8ofiwO",
+  "Description": "Test: CREATE_COLLECTION=ANO, heslo z Global Settings pres panoptes_client.",
+  "Version": "1.0.6"
+}

@@ -1,0 +1,35 @@
+{
+  "Version": "1.0.7",
+  "IsDevVersion": false,
+  "Description": "added api token env var\n",
+  "Id": "c00927c6-43e1-4c0a-9f70-e3194e469245",
+  "ParentId": "3e5d4a43-c131-4292-a1b1-285566ec3e0f",
+  "ScriptType": "PgSql",
+  "ScriptFile": "script.sql",
+  "DockerScriptPath": "/",
+  "DockerScriptName": "script.sql",
+  "ReplaceParametersInScript": true,
+  "ReplaceVariablesInScript": true,
+  "ParameterStructureFile": "parameters.json",
+  "VariablesFile": "variables.json",
+  "ParameterUsageType": "Environment",
+  "DockerParameterFilePath": null,
+  "DockerParameterFileName": null,
+  "Dockerfile": "Dockerfile",
+  "IsScriptVisible": true,
+  "DockerImage": "ambicasro/aas-psql:0.0.11",
+  "DockerWorkDir": "/",
+  "DockerRunCommand": [
+    "psql -h @{CONNECTION_STRING_HOST} -U @{CONNECTION_STRING_USER} -d @{CONNECTION_STRING_DATABASE} -p @{CONNECTION_STRING_PORT} -f /script.sql"
+  ],
+  "DockerRunVolumePath": "/run-data",
+  "ErrorFilter": [
+    "(^|[\\s\u0022:])error([\\s\u0022:]|$)",
+    "execution halted",
+    "your event was recorded in sentry",
+    "traceback \\(most recent call last\\)"
+  ],
+  "WarningFilter": [
+    "(^|[\\s\u0022:])warning([\\s\u0022:]|$)"
+  ]
+}

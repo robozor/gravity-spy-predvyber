@@ -1,0 +1,106 @@
+{
+  "Id": "4dc2bb19-6be5-44de-bdba-6118eb3fcf23",
+  "Name": "wfl_predvyber_glitchu",
+  "Description": "Orchestrace: raw_gravity_spy_import -\u003E stg_glitch_metrics -\u003E mart_glitch_kandidati -\u003E similarity_search_candidate.",
+  "Scheme": "{\u0022version\u0022: 3, \u0022nodes\u0022: [{\u0022id\u0022: \u0022b3b42886-1d3a-4e2e-9117-9648c0439122\u0022, \u0022position\u0022: {\u0022x\u0022: 0, \u0022y\u0022: 0}}, {\u0022id\u0022: \u002241ce24a3-643c-4fbd-80cf-603329a4329b\u0022, \u0022position\u0022: {\u0022x\u0022: 290, \u0022y\u0022: 0.0}}, {\u0022id\u0022: \u002235b93c6f-512b-4f22-92f5-f7e44d3620fa\u0022, \u0022position\u0022: {\u0022x\u0022: 580, \u0022y\u0022: 0.0}}, {\u0022id\u0022: \u002261052168-d4a3-468d-a58b-f7710b2f76d8\u0022, \u0022position\u0022: {\u0022x\u0022: 870, \u0022y\u0022: 0.0}}, {\u0022id\u0022: \u002230289032-93c3-4ac6-97ba-79aafa920d11\u0022, \u0022position\u0022: {\u0022x\u0022: 1160, \u0022y\u0022: 0.0}}, {\u0022id\u0022: \u002223a02a67-cae5-486f-89ab-114913ed1af9\u0022, \u0022position\u0022: {\u0022x\u0022: 1450, \u0022y\u0022: 0}}], \u0022annotations\u0022: [{\u0022id\u0022: \u0022annotation-0efcde3f-13f1-4fb1-9cf5-28baf7f49fd9\u0022, \u0022text\u0022: \u0022Raw -\u003E stg -\u003E mart -\u003E similarity search (Zooniverse Zoo Collection, secret pole primo na transformaci 19).\u0022, \u0022position\u0022: {\u0022x\u0022: 0, \u0022y\u0022: -260}, \u0022width\u0022: 200, \u0022height\u0022: 90, \u0022color\u0022: \u0022#5cb85c\u0022, \u0022borderMode\u0022: \u0022accent\u0022}], \u0022groups\u0022: [], \u0022viewport\u0022: {\u0022x\u0022: 0, \u0022y\u0022: 0, \u0022zoom\u0022: 1}}",
+  "Version": "1.0.9",
+  "StorePackageId": null,
+  "ConfirmManualRun": false,
+  "ConfirmManualRunTitle": null,
+  "ConfirmManualRunMessage": null,
+  "Steps": [
+    {
+      "Id": "35b93c6f-512b-4f22-92f5-f7e44d3620fa",
+      "Name": "stg_glitch_metrics",
+      "Description": "",
+      "Type": 10,
+      "Parameters": [
+        {
+          "Name": "transformationId",
+          "Description": "",
+          "Value": "68449d69-f1ce-47d4-8238-1bcbc59ec8b5"
+        }
+      ]
+    },
+    {
+      "Id": "41ce24a3-643c-4fbd-80cf-603329a4329b",
+      "Name": "raw_gravity_spy_import",
+      "Description": "",
+      "Type": 10,
+      "Parameters": [
+        {
+          "Name": "transformationId",
+          "Description": "",
+          "Value": "9f2a3ab4-4412-4353-b1a2-c44bc8ca9261"
+        }
+      ]
+    },
+    {
+      "Id": "30289032-93c3-4ac6-97ba-79aafa920d11",
+      "Name": "similarity_search_candidate",
+      "Description": "",
+      "Type": 10,
+      "Parameters": [
+        {
+          "Name": "transformationId",
+          "Description": "",
+          "Value": "8a727134-7d07-48ee-99aa-0fd34adbe898"
+        }
+      ]
+    },
+    {
+      "Id": "b3b42886-1d3a-4e2e-9117-9648c0439122",
+      "Name": "Start",
+      "Description": "Start of the workflow",
+      "Type": 1,
+      "Parameters": []
+    },
+    {
+      "Id": "61052168-d4a3-468d-a58b-f7710b2f76d8",
+      "Name": "mart_glitch_kandidati",
+      "Description": "",
+      "Type": 10,
+      "Parameters": [
+        {
+          "Name": "transformationId",
+          "Description": "",
+          "Value": "b6acffa4-e7b4-4ef3-9eda-46df58849e68"
+        }
+      ]
+    },
+    {
+      "Id": "23a02a67-cae5-486f-89ab-114913ed1af9",
+      "Name": "End",
+      "Description": "End of the workflow",
+      "Type": 2,
+      "Parameters": []
+    }
+  ],
+  "Connectors": [
+    {
+      "Id": "0692c307-0366-4dd5-9d63-73dc2fc3710a",
+      "ToStepId": "41ce24a3-643c-4fbd-80cf-603329a4329b",
+      "FromStepId": "b3b42886-1d3a-4e2e-9117-9648c0439122"
+    },
+    {
+      "Id": "3b96b230-e9b4-4a5e-9484-5e7e107c44f1",
+      "ToStepId": "35b93c6f-512b-4f22-92f5-f7e44d3620fa",
+      "FromStepId": "41ce24a3-643c-4fbd-80cf-603329a4329b"
+    },
+    {
+      "Id": "88495ab1-4987-4077-a41e-a805bbcc3881",
+      "ToStepId": "61052168-d4a3-468d-a58b-f7710b2f76d8",
+      "FromStepId": "35b93c6f-512b-4f22-92f5-f7e44d3620fa"
+    },
+    {
+      "Id": "f3b4dff9-72a8-4be2-8fed-ecb8f7a58877",
+      "ToStepId": "30289032-93c3-4ac6-97ba-79aafa920d11",
+      "FromStepId": "61052168-d4a3-468d-a58b-f7710b2f76d8"
+    },
+    {
+      "Id": "fa79bc9f-f57d-415b-b1db-5010ace69240",
+      "ToStepId": "23a02a67-cae5-486f-89ab-114913ed1af9",
+      "FromStepId": "30289032-93c3-4ac6-97ba-79aafa920d11"
+    }
+  ]
+}

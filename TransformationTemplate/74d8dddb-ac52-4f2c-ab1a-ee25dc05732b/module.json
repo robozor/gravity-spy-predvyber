@@ -1,0 +1,10 @@
+{
+  "Id": "74d8dddb-ac52-4f2c-ab1a-ee25dc05732b",
+  "Name": "Python Script",
+  "Description": "For custom Python scripting",
+  "DockerRepository": "",
+  "IsSystem": true,
+  "Version": "0.0.8",
+  "StorePackageId": "019bb1bb-5a00-74b4-8eda-16316b6da6f5",
+  "Tags": []
+}
